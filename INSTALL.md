@@ -49,7 +49,7 @@ sessions, which do not read plugins installed on your machine.
 | Every brand asset | Logo, typefaces, 3D renders, backgrounds, illustrations |
 | A renderer | HTML to PNG and print-ready PDF |
 | A checker | Colour, contrast, type, claims, and the brand's art direction |
-| Nine finished pieces | In `marketing/`, each with the brief that produced it |
+| Eleven finished pieces | In `marketing/`, each with the brief that produced it |
 
 It is a large plugin — the brand assets are most of it — so the first install
 takes a minute or two on a slow connection.
@@ -89,7 +89,7 @@ Be specific about the piece, the audience and the moment.
 > they can bring us a product and we will show them the line it would run on.
 > By invitation, placeholder dates.
 
-The nine pieces in `marketing/` each open with the brief that produced them.
+The eleven pieces in `marketing/` each open with the brief that produced them.
 They are the best starting point.
 
 ---
