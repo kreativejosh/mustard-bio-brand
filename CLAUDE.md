@@ -1,5 +1,6 @@
 # Mustard Bio brand repo — notes for Claude
 
+- **Making any brand asset or marketing material — a deck, flyer, event flyer, poster, card, social post, banner, ad, one-pager, packaging or merch artwork, or a critique of one? Load the `mustard-brand` skill, or read `skills/mustard-brand/SKILL.md`, and follow it. Do not improvise from this file.** It carries the composition law, the colour and type rules with real contrast numbers, exact sizes and recipes per artefact, the asset index, the claims policy, and the render + brandcheck scripts.
 - Read `brief/brief.md` and `docs/logo-reference.md` first.
 - The logo is fixed. Do not redraw or re-space it; use the SVGs in `logo/svg/` or regenerate with `source/build_logo.py`. The capsule o is artwork, not a typed character.
 - Colour is defined in `design-system/tokens.css` (charcoal #222F30, off-white #F7F7F5, lime #A7E26E dose, mint #CEF79E). Logo stays geometry-identical; only its fill changes (lime dose on dark grounds only).
@@ -11,3 +12,5 @@
 - Typeface already in use: IBM Plex Sans (wordmark), IBM Plex Mono (labels/technical). Both SIL OFL, files in `source/fonts/`.
 - Audience and context: pharmaceutical manufacturing (GMP facilities, regulators, pharma brand partners) plus manufacturing software. The identity must work on cartons and labels at small sizes, etched/printed on stainless equipment, and in software UIs.
 - Next phase: brand identity and design system. Suggested home: `identity/` for guidelines, `design-system/` for tokens and components.
+- Design system: `design-system/tokens/primitives.json` + `semantic.json` (W3C DTCG) are the ONLY hand-written source. `node design-system/build.mjs` generates `tokens.css`, `tokens.json`, `dist/*` (Sass, JS/TS, Tailwind, Figma) and the `:root` block inside `skills/mustard-brand/assets/mustard.css`. Never hand-edit a generated file; `build.mjs --check` fails if one is stale.
+- Ink tokens are grouped by the ground they are legal on: `--mb-ink-on-light-*`, `--mb-ink-on-dark-*`, `--mb-ink-on-deep-*`. Sage on deep sea is 4.24 and fails AA; deep sea takes stone. `node design-system/build.mjs --report` prints the full matrix, `--audit` finds near-brand colours that have drifted elsewhere in the repo.

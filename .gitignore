@@ -7,3 +7,13 @@ identity/blender/hd8/
 identity/blender/ph/
 identity/render/stat8k/
 identity/render/final8/
+
+# brand skill tooling
+skills/mustard-brand/node_modules/
+skills/mustard-brand/out/
+**/out/
+
+# 3D pipeline working links (rebuilt by identity/render/setup-3d.sh)
+identity/render/node_modules
+identity/render/logo
+identity/render/fonts
