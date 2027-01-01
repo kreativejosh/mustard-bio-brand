@@ -1,0 +1,86 @@
+<!doctype html><meta charset="utf-8"><title>Mustard Bio — event flyers</title>
+<!--
+  Two A5 flyers. Trim 148 x 210 mm, bleed 154 x 216 mm.
+
+  The last pass set everything under the headline in 2.5mm mono. At A5, held in
+  a hand, that is unreadable and it is why they read as slop. The hierarchy here
+  is four steps and the middle two are Sans, at sizes a person can actually read:
+
+    display 13mm (condensed) · lead 4.6mm · body 3.4mm · labels 2.9mm mono
+
+  A5 is a HANDOUT. It is allowed to carry more than a poster, because the reader
+  is holding it.
+-->
+<link rel="stylesheet" href="/skills/mustard-brand/assets/mustard.css">
+<script src="/skills/mustard-brand/assets/generate.js"></script>
+<style>body{margin:0;background:#8d918f;padding:10mm;display:flex;flex-wrap:wrap;gap:10mm}
+  @page{margin:0} body.solo{background:transparent;padding:0}
+  .a5{width:154mm;height:216mm;--mb-base:3.4mm;--mb-bleed:3mm;--mb-margin:13mm;
+      --mb-s-label:2.9mm;--mb-s-lead:4.6mm;--mb-s-body:3.4mm}</style>
+
+<!-- 01 · the briefing -->
+<div class="mb-art mb-dark a5" id="a5-event-bring-us-a-product" data-format="a5-flyer" style="--mb-s-d1:17mm">
+  <div class="mb-grade mb-abs" style="left:0;right:0;top:0;height:96mm;--mb-grade-sat:.24;--mb-grade-amt:.6">
+    <img src="/marketing/fpo/fpo-operator-panel.png" alt="" style="object-position:46% 40%">
+  </div>
+  <div class="mb-abs" style="left:0;right:0;top:50mm;height:48mm;background:linear-gradient(180deg,
+       rgba(34,47,48,0) 0%, rgba(34,47,48,.9) 76%, var(--mb-charcoal) 100%)"></div>
+
+  <img src="/identity/assets/logo/primary-white-dose.svg" alt="Mustard Bio"
+       class="mb-abs" style="left:13mm;top:13mm;width:34mm">
+
+  <div class="mb-abs" style="left:13mm;right:13mm;top:76mm;bottom:15mm;display:flex;flex-direction:column;justify-content:space-between">
+    <div>
+      <h1 class="mb-d1 mb-poster mb-tight">Bring us<br>a product.</h1>
+      <p class="mb-lead" style="max-width:24ch;margin-top:6mm;color:var(--mb-white)">We will show you the
+        line it would run on.</p>
+      <p class="mb-body" style="max-width:46ch;margin-top:5mm;color:var(--mb-sage)">An hour on contract and
+        white-label manufacturing: the quality systems around the line, what we would need from you, and
+        where a planned facility is honest about what it cannot do yet.</p>
+      <div class="mb-chips" style="margin-top:6mm">
+        <span>Tablets</span><span>Capsules</span><span>Contract</span><span>White-label</span>
+      </div>
+    </div>
+
+    <div class="mb-details" style="grid-template-columns:repeat(4,1fr)">
+      <div><span class="mb-lab mb-k">Date</span><span class="mb-lab">00 Month 0000</span></div>
+      <div><span class="mb-lab mb-k">Time</span><span class="mb-lab">00:00 &ndash; 00:00</span></div>
+      <div><span class="mb-lab mb-k">Venue</span><span class="mb-lab">Venue name, City</span></div>
+      <div><span class="mb-lab mb-k">Entry</span><span class="mb-lab">By invitation</span></div>
+    </div>
+  </div>
+  <div class="mb-edge mb-edge-b" style="--mb-edge-w:6mm"></div>
+</div>
+
+<!-- 02 · the demonstration -->
+<div class="mb-art mb-deep a5" id="a5-event-try-to-break-it" data-format="a5-flyer" style="--mb-s-d1:22mm">
+  <div class="mb-tonal mb-round" style="right:-40mm;top:-30mm;width:140mm;height:140mm;
+       --mb-tonal-ink:rgba(255,255,255,.055)"></div>
+
+  <div class="mb-safe" style="display:flex;flex-direction:column">
+    <div class="mb-row" style="align-items:flex-start">
+      <img src="/identity/assets/logo/primary-white-dose.svg" alt="Mustard Bio" style="width:34mm">
+      <span class="mb-tag">Maverick OS</span>
+    </div>
+
+    <h1 class="mb-d1 mb-poster mb-tight" style="margin-top:12mm">Come and<br>try to<br>break it.</h1>
+    <p class="mb-lead" style="max-width:26ch;margin-top:6mm;color:var(--mb-white)">A working demonstration,
+      not a promise.</p>
+
+    <div class="mb-abs" style="left:0;right:0;top:132mm;height:26mm;color:var(--mb-mint);opacity:.9;overflow:hidden">
+      <script>document.write(MB.tolerance({ w: 560, h: 100, points: 80, band: 0.36, seed: 'break-it' }))</script>
+    </div>
+
+    <div style="margin-top:auto">
+      <p class="mb-body" style="max-width:50ch;color:var(--mb-stone)">What you will see runs on simulated
+        pharmaceutical workflows: batch creation, pre-start checks, electronic sign-offs and release
+        checks. Maverick OS is <span class="mb-key">not yet validated or deployed</span> for routine
+        production use.</p>
+      <div class="mb-details" style="grid-template-columns:repeat(3,1fr);margin-top:6mm">
+        <div><span class="mb-lab mb-k">Date</span><span class="mb-lab">00 Month 0000 &middot; 00:00</span></div>
+        <div><span class="mb-lab mb-k">Venue</span><span class="mb-lab">Venue name, City</span></div>
+        <div><span class="mb-lab mb-k">Entry</span><span class="mb-lab">By invitation</span></div>
+      </div>
+    </div>
+  </div>
+</div>

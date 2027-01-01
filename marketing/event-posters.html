@@ -1,0 +1,123 @@
+<!doctype html><meta charset="utf-8"><title>Mustard Bio — event posters</title>
+<!--
+  Three A3 event posters. Trim 297 x 420 mm, bleed 303 x 426 mm.
+
+  Display is IBM Plex Sans Condensed — the logo's own superfamily, so it reads
+  as a sibling, and it carries a poster at Regular weight. Headings, lead and
+  body stay on the Sans, which is what makes the hierarchy legible.
+
+  INFORMATION HIERARCHY on every poster, four steps and no more:
+    1 the event name          display, condensed
+    2 what it is              lead, Sans, 6mm — the step that was missing before
+    3 the explanation         body, Sans, 4mm — readable, not 2.5mm mono
+    4 the facts               detail columns, mono, 3.2mm
+
+  Earlier passes set everything below the headline in 2.5mm mono. That is why
+  they read as slop: there was no middle, and the bottom was unreadable.
+-->
+<link rel="stylesheet" href="/skills/mustard-brand/assets/mustard.css">
+<script src="/skills/mustard-brand/assets/generate.js"></script>
+<style>body{margin:0;background:#8d918f;padding:10mm;display:flex;flex-wrap:wrap;gap:10mm}
+  @page{margin:0} body.solo{background:transparent;padding:0}
+  .a3{width:303mm;height:426mm;--mb-base:5mm;--mb-bleed:3mm;--mb-margin:20mm;
+      --mb-s-label:3.2mm;--mb-s-lead:6mm;--mb-s-body:4mm}</style>
+
+<!-- 01 · the briefing. Subject: the operator. -->
+<div class="mb-art mb-dark a3" id="poster-01-bring-us-a-product" data-format="a3-poster" style="--mb-s-d1:42mm">
+  <div class="mb-grade mb-abs" style="left:0;right:0;top:0;height:186mm;--mb-grade-sat:.24;--mb-grade-amt:.62">
+    <img src="/marketing/fpo/fpo-operator-panel.png" alt="" style="object-position:46% 40%">
+  </div>
+  <div class="mb-abs" style="left:0;right:0;top:96mm;height:92mm;background:linear-gradient(180deg,
+       rgba(34,47,48,0) 0%, rgba(34,47,48,.88) 74%, var(--mb-charcoal) 100%)"></div>
+
+  <img src="/identity/assets/logo/primary-white-dose.svg" alt="Mustard Bio"
+       class="mb-abs" style="left:20mm;top:20mm;width:46mm">
+  <span class="mb-lab mb-abs" style="right:20mm;top:22mm;color:var(--mb-mint)">A briefing &middot; by invitation</span>
+
+  <div class="mb-abs" style="left:20mm;right:20mm;top:150mm;bottom:20mm;display:flex;flex-direction:column;justify-content:space-between">
+    <h1 class="mb-d1 mb-poster mb-tight">Bring us<br>a product.</h1>
+    <p class="mb-lead" style="max-width:26ch;margin-top:10mm;color:var(--mb-white)">We will show you the
+      line it would run on.</p>
+    <p class="mb-body" style="max-width:52ch;margin-top:8mm;color:var(--mb-sage)">An hour on contract and
+      white-label manufacturing: the quality systems around the line, what we would need from you, and
+      where a planned facility is honest about what it cannot do yet.</p>
+
+    <div class="mb-chips" style="margin-top:9mm;margin-bottom:9mm">
+      <span>Oral solid dosage</span><span>Tablets</span><span>Capsules</span><span>White-label</span>
+    </div>
+
+    <div class="mb-details" style="grid-template-columns:repeat(4,1fr)">
+      <div><span class="mb-lab mb-k">Date</span><span class="mb-lab">00 Month 0000</span></div>
+      <div><span class="mb-lab mb-k">Time</span><span class="mb-lab">00:00 &ndash; 00:00</span></div>
+      <div><span class="mb-lab mb-k">Venue</span><span class="mb-lab">Venue name, City</span></div>
+      <div><span class="mb-lab mb-k">Entry</span><span class="mb-lab">By invitation</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- 02 · the demonstration. Subject: the type and the trace. -->
+<div class="mb-art mb-deep a3" id="poster-02-break-it" data-format="a3-poster" style="--mb-s-d1:62mm">
+  <div class="mb-tonal mb-round" style="right:-70mm;top:-40mm;width:260mm;height:260mm;
+       --mb-tonal-ink:rgba(255,255,255,.05)"></div>
+
+  <div class="mb-safe" style="display:flex;flex-direction:column">
+    <div class="mb-row" style="align-items:flex-start">
+      <img src="/identity/assets/logo/primary-white-dose.svg" alt="Mustard Bio" style="width:46mm">
+      <span class="mb-tag">Maverick OS</span>
+    </div>
+
+    <h1 class="mb-d1 mb-poster mb-tight" style="margin-top:20mm">Come and<br>try to<br>break it.</h1>
+    <p class="mb-lead" style="max-width:28ch;margin-top:10mm;color:var(--mb-white)">A working
+      demonstration, not a promise.</p>
+
+    <div class="mb-abs" style="left:0;right:0;top:236mm;height:54mm;color:var(--mb-mint);opacity:.9;overflow:hidden">
+      <script>document.write(MB.tolerance({ w: 700, h: 170, points: 96, band: 0.38, seed: 'break-it-a3' }))</script>
+    </div>
+
+    <div style="margin-top:auto">
+      <p class="mb-body" style="max-width:58ch;color:var(--mb-stone)">What you will see runs on simulated
+        pharmaceutical workflows: batch creation, pre-start checks, electronic sign-offs, process monitoring
+        and release checks. Maverick OS is <span class="mb-key">not yet validated or deployed</span> for
+        routine production use.</p>
+      <div class="mb-details" style="grid-template-columns:repeat(3,1fr);margin-top:9mm">
+        <div><span class="mb-lab mb-k">Date</span><span class="mb-lab">00 Month 0000 &middot; 00:00</span></div>
+        <div><span class="mb-lab mb-k">Venue</span><span class="mb-lab">Venue name, City</span></div>
+        <div><span class="mb-lab mb-k">Entry</span><span class="mb-lab">By invitation &middot; website-domain</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 03 · the open day. Subject: the facility, in a block the line crosses into. -->
+<div class="mb-art a3" id="poster-03-built-to-specification" data-format="a3-poster" style="--mb-s-d1:40mm">
+  <div class="mb-trim">
+    <div class="mb-abs" style="left:98mm;top:62mm;right:0;bottom:84mm;background:var(--mb-ground-quiet)"></div>
+    <div class="mb-grade mb-abs" style="left:98mm;top:142mm;right:0;bottom:84mm;--mb-grade-sat:.3;--mb-grade-amt:.4">
+      <img src="/identity/assets/render/facility-corridor.jpg" alt="" style="object-position:52% 52%">
+    </div>
+
+    <img src="/identity/assets/logo/primary-charcoal.svg" alt="Mustard Bio"
+         class="mb-abs" style="left:20mm;top:20mm;width:46mm">
+    <span class="mb-lab mb-abs" style="right:20mm;top:22mm">Planned pilot facility &middot; Mowe, Ogun State</span>
+
+    <h1 class="mb-d1 mb-poster mb-tight mb-abs" style="left:26mm;top:62mm;right:16mm">
+      Built<br><span style="padding-left:72mm;display:block">to spec.</span></h1>
+
+    <div class="mb-abs" style="left:20mm;top:160mm;width:70mm">
+      <p class="mb-lead" style="color:var(--mb-text)">A walk through the drawings before the walls.</p>
+      <p class="mb-body" style="margin-top:7mm;color:var(--mb-ink-on-light-print)">Four thousand square feet,
+        planned around oral solid dosage. Commercial production depends on qualification and regulatory
+        approvals, and we will say so in the room.</p>
+    </div>
+
+    <div class="mb-abs" style="left:20mm;right:20mm;bottom:20mm">
+      <div class="mb-details" style="grid-template-columns:repeat(4,1fr)">
+        <div><span class="mb-lab mb-k">Date</span><span class="mb-lab">00 Month 0000</span></div>
+        <div><span class="mb-lab mb-k">Time</span><span class="mb-lab">00:00 &ndash; 00:00</span></div>
+        <div><span class="mb-lab mb-k">Venue</span><span class="mb-lab">Venue name, City</span></div>
+        <div><span class="mb-lab mb-k">Entry</span><span class="mb-lab">By invitation</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="mb-edge mb-edge-b" style="--mb-edge-w:8mm"></div>
+</div>
