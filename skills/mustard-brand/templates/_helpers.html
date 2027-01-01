@@ -1,0 +1,36 @@
+<!-- Shared head for every Mustard Bio artboard. Paste into each template. -->
+<link rel="stylesheet" href="/skills/mustard-brand/assets/mustard.css">
+<script src="/skills/mustard-brand/assets/generate.js"></script>
+<script>
+/* The calibration rule: 11 graduations, the sixth doubled and lime.
+   rule({h, w, pitch, colour, dose}) — any CSS length for h/w/pitch. */
+function rule(o = {}) {
+  const { h = '4em', w = '.14em', pitch = '.5em', colour = '', dose = '' } = o;
+  const hs = [30, 100, 85, 70, 55, 40, 55, 70, 85, 100, 30];
+  return `<div class="mb-rule" style="--mb-rule-h:${h};--mb-rule-w:${w};--mb-rule-pitch:${pitch}`
+    + (colour ? `;color:${colour}` : '') + (dose ? `;--mb-rule-dose:${dose}` : '') + '">'
+    + hs.map((p) => `<span style="height:${p}%"></span>`).join('') + '</div>';
+}
+/* ORIGINAL ARTWORK. The brand is parametric geometry, not a picture library:
+   generate a drawing FOR this piece, seeded from the piece, and never place the
+   website's illustrations or renders. See references/10-origination.md.
+
+     MB.calibration  measurement, standards, tolerance, control
+     MB.tolerance    process control, quality, monitoring, release
+     MB.capsules     the product, dosage form, what is made
+     MB.strata       the software, the layer over production
+     MB.aperture     one reading, one figure, a focus
+     MB.weave        process, throughput, systems, networks
+
+   Load it with:  <script src="/skills/mustard-brand/assets/generate.js"></script>
+   Then:          document.write(MB.calibration({ w: 900, h: 400, seed: 'open-day' }))
+
+   Each generator returns an inline <svg> that inherits colour from its parent,
+   and marks one element as the dose in lime when dose:true. */
+
+/* An icon from web/lib/brand.ts ICONS — paste the inner markup as `d`. */
+function icon(d, size = '1.4em') {
+  return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25"
+    stroke-linecap="round" stroke-linejoin="round" style="width:${size};height:${size}">${d}</svg>`;
+}
+</script>

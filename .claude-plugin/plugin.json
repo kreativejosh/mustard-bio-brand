@@ -1,0 +1,8 @@
+{
+  "name": "mustard-bio-brand",
+  "version": "1.0.0",
+  "description": "Mustard Bio's creative design director. Makes on-brand marketing — decks, flyers, event posters, social posts, packaging artwork — and renders it to print-ready files. Ships the whole brand with it: tokens, logo, typefaces, imagery and the claims policy.",
+  "author": { "name": "Mustard Bio" },
+  "homepage": "https://github.com/kreativejosh/mustard-bio-brand",
+  "keywords": ["brand", "design", "marketing", "pharmaceutical", "swiss", "design-system"]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "mustard-brand",
+  "private": true,
+  "type": "module",
+  "description": "Mustard Bio brand skill: renderer and brand checker.",
+  "scripts": {
+    "render": "node scripts/render.mjs",
+    "check": "node scripts/brandcheck.mjs",
+    "postinstall": "node -e \"console.log('Next: npx playwright install chromium')\""
+  },
+  "devDependencies": { "playwright": "^1.49.0" }
+}

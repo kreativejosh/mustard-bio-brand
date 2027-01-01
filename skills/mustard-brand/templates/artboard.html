@@ -1,0 +1,55 @@
+<!doctype html><meta charset="utf-8"><title>Mustard Bio — artboard</title>
+<!--
+  Generic artboard. Copy this file, set the size and --mb-base, compose.
+
+  Give every piece class="mb-art" and a UNIQUE id — the id becomes the filename.
+  Set width/height in px for screen work, in mm for print.
+
+    node skills/mustard-brand/scripts/render.mjs <this file>
+    node skills/mustard-brand/scripts/brandcheck.mjs <this file> --deep
+
+  Add class="mb-guides" while composing to see the 12-column grid.
+  Remove it before export; brandcheck fails if it ships.
+-->
+<link rel="stylesheet" href="/skills/mustard-brand/assets/mustard.css">
+<!-- original artwork for this piece: MB.calibration/tolerance/capsules/strata/aperture/weave.
+     Seed it from the piece. Never place the website's illustrations or renders. -->
+<script src="/skills/mustard-brand/assets/generate.js"></script>
+<script>
+function rule(o = {}) {
+  const { h = '4em', w = '.14em', pitch = '.5em', colour = '', dose = '' } = o;
+  return `<div class="mb-rule" style="--mb-rule-h:${h};--mb-rule-w:${w};--mb-rule-pitch:${pitch}`
+    + (colour ? `;color:${colour}` : '') + (dose ? `;--mb-rule-dose:${dose}` : '') + '">'
+    + [30,100,85,70,55,40,55,70,85,100,30].map((p) => `<span style="height:${p}%"></span>`).join('') + '</div>';
+}
+</script>
+<style>body{margin:0;background:#8d918f;display:flex;flex-wrap:wrap;gap:24px;padding:24px}</style>
+
+<!-- ============ one artboard. size it, ground it, compose it ============ -->
+<div class="mb-art" id="untitled" style="width:1080px;height:1350px;--mb-base:22px;--mb-margin:7%">
+
+  <!-- 1. GROUND: add .mb-dark / .mb-deep / .mb-ground-white to the artboard above -->
+
+  <div class="mb-safe mb-spread">
+
+    <!-- HEAD + STATEMENT. They travel together: the statement sits in the top
+         third (an announcement) or the bottom third (a signature), never in the
+         middle. See references/08-direction.md. -->
+    <div class="mb-stack" style="gap:28px">
+      <div class="mb-row">
+        <img src="/identity/assets/logo/primary-charcoal.svg" alt="Mustard Bio" style="width:40%">
+        <!-- <span class="mb-tag">Label</span> -->
+      </div>
+      <!-- 2. THE DISPLAY STATEMENT, broken two-tone on a clause -->
+      <h1 class="mb-d2">First clause <span class="mb-mute">second clause.</span></h1>
+    </div>
+
+    <!-- FOOT: mono labels at the edges -->
+    <div class="mb-row" style="align-items:flex-end">
+      <span class="mb-lab">website-domain</span>
+      <!-- 3. THE DOSE, if the tag above is not carrying it: -->
+      <script>document.write(rule({ h: '3em', w: '.12em', pitch: '.42em' }))</script>
+    </div>
+
+  </div>
+</div>

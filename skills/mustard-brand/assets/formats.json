@@ -1,0 +1,106 @@
+{
+  "$comment": "Mustard Bio artefact formats. The skill reads this before choosing a size. Verified Jan 2026; platform specs drift, so re-check the source column when something looks wrong. safe = inset in px/mm that must hold all type and the logo. crop = what a platform may cut AFTER you post, which is the thing that actually catches people out.",
+
+  "social": {
+    "instagram-portrait": {
+      "label": "Instagram / Facebook feed, portrait",
+      "w": 1080, "h": 1350, "ratio": "4:5",
+      "safe": { "top": 80, "right": 80, "bottom": 80, "left": 80 },
+      "crop": {
+        "what": "profile grid",
+        "note": "The grid cell is 3:4 since Jan 2025. A 4:5 post is proportionally wider, so the grid trims the LEFT AND RIGHT edges by about 6% each. Keep type and the logo inside a 135px side inset if the piece must read in the grid.",
+        "sideInset": 135
+      },
+      "use": "The default social post. Most screen space in feed."
+    },
+    "instagram-square": {
+      "label": "Instagram / LinkedIn carousel, square",
+      "w": 1080, "h": 1080, "ratio": "1:1",
+      "safe": { "top": 72, "right": 72, "bottom": 72, "left": 72 },
+      "crop": {
+        "what": "profile grid",
+        "note": "A square post in a 3:4 grid cell loses about 12.5% from EACH side. Square is the worst format for grid survival; use 4:5 unless the piece is a carousel.",
+        "sideInset": 200
+      },
+      "use": "Carousels, and sets that must read as squares."
+    },
+    "instagram-story": {
+      "label": "Instagram / Facebook / WhatsApp story, Reels cover",
+      "w": 1080, "h": 1920, "ratio": "9:16",
+      "safe": { "top": 310, "right": 80, "bottom": 310, "left": 80 },
+      "crop": {
+        "what": "platform UI",
+        "note": "The app draws its own chrome over the top and bottom 310px: avatar, name and close at the top, reply bar and link sticker at the bottom. Nothing readable goes there.",
+        "sideInset": 0
+      },
+      "use": "Stories, Reels covers, WhatsApp status."
+    },
+    "linkedin-portrait": {
+      "label": "LinkedIn single image, portrait",
+      "w": 1080, "h": 1350, "ratio": "4:5",
+      "safe": { "top": 80, "right": 80, "bottom": 80, "left": 80 },
+      "crop": { "what": "none in feed", "note": "LinkedIn shows 4:5 in full. The B2B default for this brand.", "sideInset": 0 },
+      "use": "The default for partner, investor and recruitment posts."
+    },
+    "linkedin-landscape": {
+      "label": "LinkedIn / X, landscape",
+      "w": 1200, "h": 628, "ratio": "1.91:1",
+      "safe": { "top": 56, "right": 64, "bottom": 56, "left": 64 },
+      "crop": { "what": "link preview", "note": "Also the Open Graph size. A link card may letterbox it; keep type off the extreme edges.", "sideInset": 0 },
+      "use": "Link posts and the OG image for a page."
+    },
+    "x-landscape": {
+      "label": "X in-feed, landscape",
+      "w": 1600, "h": 900, "ratio": "16:9",
+      "safe": { "top": 72, "right": 80, "bottom": 72, "left": 80 },
+      "crop": { "what": "feed preview", "note": "X may show a 16:9 crop of a taller image. Posting 16:9 avoids the guesswork.", "sideInset": 0 },
+      "use": "X posts with an image."
+    },
+    "youtube-thumbnail": {
+      "label": "YouTube thumbnail",
+      "w": 1280, "h": 720, "ratio": "16:9",
+      "safe": { "top": 48, "right": 56, "bottom": 96, "left": 56 },
+      "crop": { "what": "duration badge", "note": "The duration chip sits bottom-right; the progress bar covers the bottom edge on a watched video.", "sideInset": 0 },
+      "use": "Video thumbnails."
+    }
+  },
+
+  "banner": {
+    "linkedin-company": {
+      "label": "LinkedIn company banner",
+      "w": 1128, "h": 191, "ratio": "5.9:1",
+      "safe": { "top": 24, "right": 40, "bottom": 24, "left": 300 },
+      "crop": { "what": "avatar overlap", "note": "The company logo sits over the lower left. Keep the left 300px clear, and expect the bottom edge to be hidden on some layouts.", "sideInset": 0 },
+      "use": "Company page header."
+    },
+    "x-header": {
+      "label": "X header",
+      "w": 1500, "h": 500, "ratio": "3:1",
+      "safe": { "top": 40, "right": 56, "bottom": 140, "left": 260 },
+      "crop": { "what": "avatar and responsive crop", "note": "The avatar overlaps the lower left and the header crops differently on mobile. Centre anything that must survive.", "sideInset": 0 },
+      "use": "X profile header."
+    },
+    "youtube-banner": {
+      "label": "YouTube channel banner",
+      "w": 2560, "h": 1440, "ratio": "16:9",
+      "safe": { "top": 509, "right": 507, "bottom": 508, "left": 507 },
+      "crop": { "what": "device crop", "note": "Only the centre 1546 x 423 is guaranteed on every device. Everything else is decoration that TV and desktop may reveal.", "sideInset": 0 },
+      "use": "Channel header."
+    }
+  },
+
+  "print": {
+    "a5-flyer":  { "label": "A5 flyer",  "trimMm": [148, 210], "bleedMm": [154, 216], "marginMm": 13, "use": "Handout. Read at arm's length." },
+    "a4-flyer":  { "label": "A4 flyer / one-pager", "trimMm": [210, 297], "bleedMm": [216, 303], "marginMm": 18, "use": "Leave-behind, one-pager." },
+    "a3-poster": { "label": "A3 poster", "trimMm": [297, 420], "bleedMm": [303, 426], "marginMm": 20, "use": "Indoor poster, read at 2-3m." },
+    "a2-poster": { "label": "A2 poster", "trimMm": [420, 594], "bleedMm": [426, 600], "marginMm": 28, "use": "Foyer, exhibition." },
+    "business-card": { "label": "Business card", "trimMm": [85, 55], "bleedMm": [91, 61], "marginMm": 7, "use": "Already designed. Do not redesign." },
+    "roll-up": { "label": "Roll-up banner", "trimMm": [850, 2000], "bleedMm": [850, 2050], "marginMm": 50,
+      "note": "Nothing vital in the bottom 300mm: the base hides it. Read from 3-5m.", "use": "Stand, event." }
+  },
+
+  "screen": {
+    "slide-16-9": { "label": "Slide, 16:9", "w": 1920, "h": 1080, "safe": { "top": 120, "right": 120, "bottom": 120, "left": 120 }, "use": "Decks." },
+    "email-header": { "label": "Email header", "w": 1200, "h": 400, "safe": { "top": 48, "right": 56, "bottom": 48, "left": 56 }, "use": "Campaign header." }
+  }
+}

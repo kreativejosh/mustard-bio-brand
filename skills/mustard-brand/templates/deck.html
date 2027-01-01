@@ -1,0 +1,121 @@
+<!doctype html><meta charset="utf-8"><title>Mustard Bio — deck</title>
+<!--
+  16:9 deck, 1920×1080. Seven slide types, empty. See references/04-artefacts.md
+  for what each is for and the recommended rhythm (dark slides punctuate).
+
+  One idea per slide. Built to be glanced at while someone talks.
+
+    node skills/mustard-brand/scripts/render.mjs <this file> --pdf
+-->
+<link rel="stylesheet" href="/skills/mustard-brand/assets/mustard.css">
+<!-- original artwork for this piece: MB.calibration/tolerance/capsules/strata/aperture/weave.
+     Seed it from the piece. Never place the website's illustrations or renders. -->
+<script src="/skills/mustard-brand/assets/generate.js"></script>
+<script>
+function rule(o = {}) {
+  const { h = '120px', w = '4px', pitch = '14px', colour = '', dose = '' } = o;
+  return `<div class="mb-rule" style="--mb-rule-h:${h};--mb-rule-w:${w};--mb-rule-pitch:${pitch}`
+    + (colour ? `;color:${colour}` : '') + (dose ? `;--mb-rule-dose:${dose}` : '') + '">'
+    + [30,100,85,70,55,40,55,70,85,100,30].map((p) => `<span style="height:${p}%"></span>`).join('') + '</div>';
+}
+</script>
+<style>
+  body{margin:0;background:#8d918f;padding:24px;display:flex;flex-direction:column;gap:24px}
+  body.solo{background:transparent;padding:0}
+  /* every slide: 1920×1080, 120px margin, deck type scale */
+  .slide{width:1920px;height:1080px;--mb-base:22px;--mb-margin:120px;
+         --mb-s-d1:110px;--mb-s-d2:76px;--mb-s-h1:52px;--mb-s-h2:36px;--mb-s-lead:28px;--mb-s-label:16px}
+</style>
+
+<!-- 1 COVER ------------------------------------------------------------- -->
+<div class="mb-art slide mb-dark" id="s01-cover">
+  <div class="mb-safe mb-spread">
+    <img src="/identity/assets/logo/primary-white-dose.svg" alt="Mustard Bio" style="width:420px">
+    <h1 class="mb-d1" style="max-width:17ch">Headline clause <span class="mb-mute">quiet clause.</span></h1>
+    <div class="mb-row" style="align-items:flex-end">
+      <span class="mb-lab">Audience · 00 Month 0000</span>
+      <script>document.write(rule({ h: '110px', w: '4px', pitch: '13px' }))</script>
+    </div>
+  </div>
+</div>
+
+<!-- 2 SECTION DIVIDER ---------------------------------------------------- -->
+<div class="mb-art slide mb-deep" id="s02-divider">
+  <div class="mb-safe mb-spread">
+    <span class="mb-lab">01</span>
+    <h2 class="mb-d2" style="margin-bottom:auto">Section title</h2>
+    <span></span>
+  </div>
+</div>
+
+<!-- 3 STATEMENT ---------------------------------------------------------- -->
+<div class="mb-art slide" id="s03-statement">
+  <div class="mb-safe mb-spread">
+    <h2 class="mb-d2" style="max-width:20ch">The single idea <span class="mb-mute">this slide exists for.</span></h2>
+    <span class="mb-lab">website-domain</span>
+  </div>
+</div>
+
+<!-- 4 SPLIT (5/7) -------------------------------------------------------- -->
+<div class="mb-art slide" id="s04-split">
+  <div class="mb-abs" style="inset:0 0 0 58%"><div class="mb-frame" style="height:100%;border-radius:0">
+    <!-- <img class="mb-cover" src="/identity/assets/render/asset-capsule-light.jpg" alt=""> -->
+  </div></div>
+  <div class="mb-abs mb-spread" style="left:120px;top:120px;bottom:120px;width:44%">
+    <span class="mb-tag">Label</span>
+    <div class="mb-stack" style="gap:28px;margin-top:70px;margin-bottom:auto">
+      <h3 class="mb-h1">Heading for this point</h3>
+      <p class="mb-body">Supporting paragraph. Twenty-five to fifty words, no more.</p>
+    </div>
+    <span class="mb-lab">website-domain</span>
+  </div>
+</div>
+
+<!-- 5 THREE-UP ----------------------------------------------------------- -->
+<div class="mb-art slide" id="s05-three">
+  <div class="mb-safe mb-spread">
+    <h3 class="mb-h1" style="max-width:22ch">Section heading</h3>
+    <div class="mb-grid mb-g3" style="--mb-gap:60px;margin-bottom:auto;margin-top:70px">
+      <div class="mb-stack" style="gap:18px;border-top:1px solid var(--mb-gray-2);padding-top:22px">
+        <span class="mb-lab mb-k">01</span><h4 class="mb-h2">Point</h4>
+        <p class="mb-body">Two lines.</p></div>
+      <div class="mb-stack" style="gap:18px;border-top:1px solid var(--mb-gray-2);padding-top:22px">
+        <span class="mb-lab mb-k">02</span><h4 class="mb-h2">Point</h4>
+        <p class="mb-body">Two lines.</p></div>
+      <div class="mb-stack" style="gap:18px;border-top:1px solid var(--mb-gray-2);padding-top:22px">
+        <span class="mb-lab mb-k">03</span><h4 class="mb-h2">Point</h4>
+        <p class="mb-body">Two lines.</p></div>
+    </div>
+    <span class="mb-lab">website-domain</span>
+  </div>
+</div>
+
+<!-- 6 DATA --------------------------------------------------------------- -->
+<div class="mb-art slide mb-ground-white" id="s06-data">
+  <div class="mb-safe mb-spread">
+    <h3 class="mb-h1">Heading</h3>
+    <div class="mb-grid mb-g4" style="--mb-gap:50px;margin-bottom:auto;margin-top:70px">
+      <div class="mb-stat mb-num"><b>000</b><span class="mb-lab">Label</span></div>
+      <div class="mb-stat mb-num"><b>000</b><span class="mb-lab">Label</span></div>
+      <div class="mb-stat mb-num"><b>000</b><span class="mb-lab">Label</span></div>
+      <div class="mb-stat mb-num"><b>000</b><span class="mb-lab">Label</span></div>
+    </div>
+    <span class="mb-lab">Source: brief/brief.md</span>
+  </div>
+</div>
+
+<!-- 7 CLOSE -------------------------------------------------------------- -->
+<div class="mb-art slide mb-dark" id="s07-close">
+  <!-- the statement sits LOW here: logo and air above, the line on the floor.
+       That is the brand's "signature" pattern. See references/08-direction.md. -->
+  <div class="mb-safe mb-spread">
+    <img src="/identity/assets/logo/primary-white-dose.svg" alt="Mustard Bio" style="width:420px">
+    <div class="mb-stack" style="gap:44px">
+      <h2 class="mb-d2" style="max-width:20ch">Closing line <span class="mb-mute">in two tones.</span></h2>
+      <div class="mb-row" style="align-items:flex-end">
+        <span class="mb-lab">name@company-domain</span>
+        <span class="mb-lab">website-domain</span>
+      </div>
+    </div>
+  </div>
+</div>

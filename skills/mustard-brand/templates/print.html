@@ -1,0 +1,51 @@
+<!doctype html><meta charset="utf-8"><title>Mustard Bio — print artboard</title>
+<!--
+  Print artboard. .mb-art is the BLEED box; .mb-trim is the finished edge;
+  .mb-safe is the type area. Anything that must survive the guillotine lives
+  inside .mb-safe. A lime edge strip is drawn on the BLEED box so it bleeds off.
+
+  Sizes: see references/04-artefacts.md. A5 = 148×210 trim, 154×216 bleed.
+
+    node skills/mustard-brand/scripts/render.mjs <this file> --dpi 300 --pdf
+    python3 identity/render/pdfprep.py <out dir>     # TrimBox/BleedBox + CMYK
+-->
+<link rel="stylesheet" href="/skills/mustard-brand/assets/mustard.css">
+<!-- original artwork for this piece: MB.calibration/tolerance/capsules/strata/aperture/weave.
+     Seed it from the piece. Never place the website's illustrations or renders. -->
+<script src="/skills/mustard-brand/assets/generate.js"></script>
+<script>
+function rule(o = {}) {
+  const { h = '12mm', w = '.45mm', pitch = '1.15mm', colour = '', dose = '' } = o;
+  return `<div class="mb-rule" style="--mb-rule-h:${h};--mb-rule-w:${w};--mb-rule-pitch:${pitch}`
+    + (colour ? `;color:${colour}` : '') + (dose ? `;--mb-rule-dose:${dose}` : '') + '">'
+    + [30,100,85,70,55,40,55,70,85,100,30].map((p) => `<span style="height:${p}%"></span>`).join('') + '</div>';
+}
+</script>
+<style>body{margin:0;background:#8d918f;padding:10mm;display:flex;flex-wrap:wrap;gap:10mm}
+  @page{margin:0} body.solo{background:transparent;padding:0}</style>
+
+<!-- A5 flyer: 148×210 trim, 3 mm bleed each side -->
+<div class="mb-art" id="a5-untitled"
+     style="width:154mm;height:216mm;--mb-base:3.8mm;--mb-bleed:3mm;--mb-margin:12mm">
+
+  <div class="mb-trim">
+    <div class="mb-safe mb-spread">
+
+      <div class="mb-stack" style="gap:6mm">
+      <div class="mb-row">
+        <img src="/identity/assets/logo/primary-charcoal.svg" alt="Mustard Bio" style="width:46mm">
+      </div>
+      <h1 class="mb-d2" style="--mb-s-d2:17mm">First clause <span class="mb-mute">second clause.</span></h1>
+      </div>
+
+      <div class="mb-row" style="align-items:flex-end">
+        <span class="mb-lab">website-domain</span>
+        <span class="mb-lab">00 Month 0000</span>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- the dose: a lime strip bled off the foot -->
+  <div class="mb-edge mb-edge-b" style="--mb-edge-w:7mm"></div>
+</div>

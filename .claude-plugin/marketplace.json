@@ -1,0 +1,12 @@
+{
+  "name": "mustard-bio",
+  "description": "Mustard Bio's brand tooling",
+  "owner": { "name": "Mustard Bio" },
+  "plugins": [
+    {
+      "name": "mustard-bio-brand",
+      "source": "./",
+      "description": "The Mustard Bio creative design director: brand direction, design system, assets and a renderer, as one installable unit."
+    }
+  ]
+}
