@@ -1,0 +1,7 @@
+[
+ {"s":"stack","v":"dark","lib":"./scenes-feed.js","w":1400,"h":1400,"t":1.1,"out":"../../marketing/renders/stack-dark.png"},
+ {"s":"stack","v":"light","lib":"./scenes-feed.js","w":1400,"h":1400,"t":2.4,"out":"../../marketing/renders/stack-light.png"},
+ {"s":"vial","v":"dark","lib":"./scenes-feed.js","w":1200,"h":1500,"t":1.6,"out":"../../marketing/renders/vial-dark.png"},
+ {"s":"vial","v":"light","lib":"./scenes-feed.js","w":1200,"h":1500,"t":3.2,"out":"../../marketing/renders/vial-light.png"},
+ {"s":"wells","v":"dark","lib":"./scenes-feed.js","w":1600,"h":1200,"t":1.0,"out":"../../marketing/renders/wells-dark.png"}
+]

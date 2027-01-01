@@ -15,15 +15,14 @@ function rule(o = {}) {
    generate a drawing FOR this piece, seeded from the piece, and never place the
    website's illustrations or renders. See references/10-origination.md.
 
-     MB.calibration  measurement, standards, tolerance, control
      MB.tolerance    process control, quality, monitoring, release
-     MB.capsules     the product, dosage form, what is made
      MB.strata       the software, the layer over production
-     MB.aperture     one reading, one figure, a focus
      MB.weave        process, throughput, systems, networks
+     MB.contour      a condition tracked over time, mapping, terrain
+     MB.matrix       batch testing, QC, coverage
 
    Load it with:  <script src="/skills/mustard-brand/assets/generate.js"></script>
-   Then:          document.write(MB.calibration({ w: 900, h: 400, seed: 'open-day' }))
+   Then:          document.write(MB.contour({ w: 900, h: 400, seed: 'open-day' }))
 
    Each generator returns an inline <svg> that inherits colour from its parent,
    and marks one element as the dose in lime when dose:true. */

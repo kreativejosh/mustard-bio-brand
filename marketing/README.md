@@ -15,6 +15,16 @@ re-render. Do not hand over only a flattened image.
 | `event-posters.html` | `poster-01-built-to-specification` | the type, crossing a quiet circle |
 | A3, 300 dpi + PDF | `poster-02-bring-us-a-product` | the photograph, in a colour block the line crosses into |
 | | `poster-03-break-it` | the word |
+| `feed-instagram.html` | `ig-01-two-businesses` | the strata render |
+| 1080 × 1350, a run of five | `ig-02-a-reading` | the type, over a sampling grid |
+| | `ig-03-mowe` | the figure, over terrain |
+| | `ig-04-roadmap` | the index |
+| | `ig-05-bring-the-formulation` | the vial |
+| `feed-linkedin.html` | `li-01-two-businesses` | the structure, as two columns |
+| 1080 × 1350, a run of five | `li-02-demonstration` | the spec sheet, and the hedge |
+| | `li-03-starting-in-nigeria` | the two sentences |
+| | `li-04-four-conversations` | the index |
+| | `li-05-not-in-an-office` | the rack of tubes |
 | `event-flyers.html` | `a5-event-bring-us-a-product` | the photograph |
 | A5, 300 dpi + PDF | `a5-event-try-to-break-it` | the type |
 
@@ -70,3 +80,74 @@ facts are **deliberate placeholders** — `00 Month 0000`, `Venue name, City`,
 with real details before printing, and do not add a claim while you are in
 there. The Maverick OS flyer carries the required hedge verbatim: it is
 demonstrated in a simulated environment and is not yet validated or deployed.
+
+
+---
+
+## The January 2027 feed runs
+
+Two runs of five, made at the same time and designed **as runs**, not as ten
+posts. `renders/` holds the 3D made for them.
+
+**They are not the same five resized.** Instagram trims a 4:5 post by about 6%
+a side in the profile grid, so its margin is 136px; LinkedIn shows 4:5 whole, so
+its margin is 96px. The register differs more than the margin does. Instagram is
+poster register — the type is the design, the copy is four words, and the longest
+body on any of the five is two lines. LinkedIn is where somebody actually reads,
+so those five carry mastheads, running numbers, detail columns, a six-item spec
+row and body copy at 26px. Same tokens, same devices, different job.
+
+### Lime across a run
+
+Every artboard has exactly one calibration device, and the rule that settled the
+ten is: **where the render already carries lime, the layout adds none.** That is
+why `ig-01`'s scale rule has a white dose, `ig-05` has no accent rule and
+`li-05` has no tag — the lime plate, the lime fill and the lit tube are each
+their piece's one lime event. `li-04` is the inverse: its vial sits behind a
+fade that washes the lime out, so the scale rule takes the dose back.
+
+### The 3D was generated for these pieces
+
+`identity/render/scenes-feed.js` adds three scenes in the brand's material
+language — `stack` (glass strata, one opaque lime plane), `vial` (the lathe
+profile from `14-three-d.md`, built in Three rather than Cycles) and `rods`.
+They are campaign scenes, so their output lives here rather than in
+`identity/assets/`.
+
+One gotcha cost two render rounds and is worth knowing: **three.js builds the
+transmission backdrop without other transmissive meshes, so anything frosted
+inside glass is simply not drawn.** The vial's lime fill was invisible until it
+became `solid()`. The existing `capsule` scene's granules are solid for the same
+reason.
+
+A fourth scene, a well plate, was authored and dropped. It read beautifully as
+an idea — one reading among forty — but stayed hazy and carried an edge artefact
+through five attempts. `rods` says the same thing and behaves.
+
+### Two defects this run found in the skill itself
+
+- **`.mb-rule` rendered nothing.** The eleven graduation heights were documented
+  in a comment but never set in CSS, so a hand-written rule of bare spans
+  collapsed to zero height — silently, and `brandcheck` cannot see an element
+  that is not there. The heights are now in `mustard.css`; `rule()` still wins
+  with inline heights.
+- **`_helpers.html` and all four templates advertised `MB.calibration`,
+  `MB.capsules` and `MB.aperture`**, which were deleted in the logo-motif purge.
+  Corrected to the five generators that exist.
+
+### What is flagged and why
+
+`--deep` is clean on both files. `--direction` leaves one flag each, both on the
+index pieces and both with the same cause:
+
+- `ig-04` **mono share 20%** against a median of 50%. An index of three roadmap
+  steps is three noun phrases in sans; setting them in mono caps at 32px would
+  be mono as body copy, which the brand forbids.
+- `li-04` **ink coverage 60%** against 35%. A four-item index with a qualifier
+  under each item is dense by design, and LinkedIn is the one surface where that
+  is the correct answer.
+
+### Still open
+
+No Pantone is nominated for lime `#A7E26E`. It does not affect these ten — they
+are screen only — but it will stop the first print job that needs a spot.

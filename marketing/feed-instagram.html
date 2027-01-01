@@ -1,0 +1,194 @@
+<!doctype html><meta charset="utf-8"><title>Mustard Bio — Instagram, Jan 2027</title>
+<!--
+  FIVE INSTAGRAM POSTS · 1080 x 1350 · instagram-portrait
+
+  REGISTER: poster. Instagram is a scroll, so the type is the design and the
+  copy is shorter than LinkedIn's. Margin is 136px, not the 80px safe area:
+  the profile grid is 3:4 and trims about 6% off each side of a 4:5 post, so
+  135px is where type actually survives in the grid.
+
+  THE RUN (designed as a run, not five posts)
+    ground     charcoal / off-white / deep sea / off-white / charcoal
+    archetype  statement / word stack / colour card / index / masthead+image
+    lime       prominent on 02 and 05; on the rest the calibration device is
+               the scale rule, whose dose graduation is the only lime.
+
+  3D is generated for these pieces, not reused: identity/render/scenes-feed.js
+  adds `stack` and `vial`, rendered to renders/. The quiet second beat is
+  generated per piece with MB.*, seeded from the piece.
+
+  CLAIMS: every line traces to brief/. Mustard Bio is a manufacturer IN
+  DEVELOPMENT — the hedges (planned, being written, simulated, not yet
+  validated) are load-bearing and are kept.
+-->
+<link rel="stylesheet" href="/skills/mustard-brand/assets/mustard.css">
+<script src="/skills/mustard-brand/assets/generate.js"></script>
+<style>
+  body{margin:0;background:#8d918f;padding:24px;display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}
+  body.solo{background:transparent;padding:0}
+  .post{width:1080px;height:1350px;--mb-base:20px;--mb-margin:136px;
+        --mb-s-label:17px;--mb-s-body:26px;--mb-s-lead:34px}
+</style>
+
+<!-- 01 ============================================================== STATEMENT
+  Piece        Instagram post, charcoal, poster register
+  Audience     people who think software and manufacturing are two companies
+  Idea         the software is not bought in; it is a layer of the same company,
+               so show it as an object: three panes you see through, one you
+               can see.
+  Substance    "one company with two connected businesses"; Maverick OS is
+               "not yet validated or deployed" -> "being written for it"
+  Hero         3D `stack`, dark, upper 58%
+  Device       scale rule, dose in white — the render's lime plate is already
+               this piece's one lime event.                                  -->
+<div class="mb-art mb-dark post" id="ig-01-two-businesses" data-format="instagram-portrait" style="--mb-s-d2:82px">
+  <div class="mb-abs" style="left:0;right:0;top:0;height:748px;overflow:hidden">
+    <img src="/marketing/renders/stack-dark.png" alt="" class="mb-cover" style="object-position:50% 44%">
+  </div>
+  <div class="mb-abs" style="left:0;right:0;top:528px;height:250px;background:linear-gradient(180deg,
+       rgba(34,47,48,0) 0%, rgba(34,47,48,.92) 68%, var(--mb-charcoal) 100%)"></div>
+
+  <div class="mb-abs" style="left:136px;right:136px;top:798px">
+    <span class="mb-lab">One company &middot; two businesses</span>
+    <h2 class="mb-d2 mb-poster" style="margin-top:24px">A factory,<br>
+      <span class="mb-mute">and the software being written for it.</span></h2>
+  </div>
+
+  <div class="mb-abs" style="left:136px;right:136px;bottom:136px;display:flex;
+       align-items:flex-end;justify-content:space-between;gap:24px">
+    <img src="/identity/assets/logo/primary-white-dose.svg" alt="Mustard Bio" style="width:288px">
+    <div class="mb-rule" style="--mb-rule-h:42px;--mb-rule-pitch:10px;--mb-rule-w:3px;color:rgba(255,255,255,.42);--mb-rule-dose:rgba(255,255,255,.80)">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+  </div>
+</div>
+
+<!-- 02 ============================================================= WORD STACK
+  Piece        Instagram post, off-white, poster register
+  Audience     a feed that has been told a hundred times that something is
+               "quality assured"
+  Idea         draw the difference instead of asserting it: a sampling grid
+               where every cell is read and exactly one carries the dose.
+  Substance    the demonstration runs simulated workflows incl. release checks
+  Hero         MB.matrix, seeded from the piece
+  Device       the matrix's own lime cell — the prominent lime of the run      -->
+<div class="mb-art mb-ground-off post" id="ig-02-a-reading" data-format="instagram-portrait" style="--mb-s-d1:148px">
+  <div class="mb-abs" style="left:-70px;right:-70px;top:590px;height:452px;color:var(--mb-sage)">
+    <script>document.write(MB.matrix({ w: 1220, h: 452, cols: 17, rows: 7, seed: 'ig02-reading', dose: true, stroke: 1.8 }))</script>
+  </div>
+
+  <div class="mb-safe mb-spread">
+    <div class="mb-stack" style="gap:34px">
+      <span class="mb-lab">Quality</span>
+      <h2 class="mb-d1 mb-poster mb-tight">A reading,<br>not an<br>opinion.</h2>
+    </div>
+    <div class="mb-stack" style="gap:18px">
+      <p class="mb-body" style="max-width:30ch">Release checks are part of the current
+        demonstration. Simulated, for now.</p>
+      <img src="/identity/assets/logo/primary-charcoal.svg" alt="Mustard Bio" style="width:260px;margin-top:14px">
+    </div>
+  </div>
+</div>
+
+<!-- 03 ============================================================ COLOUR CARD
+  Piece        Instagram post, deep sea
+  Audience     people who ask "where is it, then"
+  Idea         a site before it is a building is a drawing. So answer with a
+               contour, not a photograph of somewhere else.
+  Substance    first PLANNED facility, Mowe, Ogun State, approximately 4,000 sq ft
+  Hero         MB.contour, bled off both sides
+  Device       scale rule                                                      -->
+<div class="mb-art mb-deep post" id="ig-03-mowe" data-format="instagram-portrait" style="--mb-s-d2:78px">
+  <div class="mb-abs" style="left:-80px;right:-80px;top:586px;height:610px;color:rgba(255,255,255,.30)">
+    <script>document.write(MB.contour({ w: 1240, h: 610, levels: 13, relief: 1.9, detail: 1.35, seed: 'ig03-mowe', stroke: 1.8 }))</script>
+  </div>
+
+  <div class="mb-safe mb-spread">
+    <div class="mb-stack" style="gap:28px">
+      <img src="/identity/assets/logo/primary-white-dose.svg" alt="Mustard Bio" style="width:296px">
+      <span class="mb-lab" style="margin-top:18px">Mowe &middot; Ogun State &middot; Nigeria</span>
+      <h2 class="mb-d2 mb-poster">About four thousand square feet.<br>
+        <span class="mb-mute">Planned, not yet built.</span></h2>
+    </div>
+    <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:24px">
+      <span class="mb-lab">Oral solid dosage &middot; first line</span>
+      <div class="mb-rule" style="--mb-rule-h:42px;--mb-rule-pitch:10px;--mb-rule-w:3px;color:rgba(255,255,255,.46)">
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 04 ================================================================== INDEX
+  Piece        Instagram post, off-white
+  Audience     anyone who hears "automation" and pictures nobody in the room
+  Idea         the roadmap's third step is the honest one: supervised. Make the
+               person the headline rather than the automation.
+  Substance    roadmap: monitoring -> operator decision support -> SUPERVISED automation
+  Hero         MB.strata, beside the index
+  Device       scale rule                                                      -->
+<div class="mb-art mb-ground-off post" id="ig-04-roadmap" data-format="instagram-portrait" style="--mb-s-d2:78px;--mb-s-h1:64px">
+  <div class="mb-abs" style="right:104px;top:150px;width:300px;height:300px;color:var(--mb-sage)">
+    <script>document.write(MB.strata({ w: 300, h: 300, layers: 4, ruled: 1, gap: 1.1, lines: 13, seed: 'ig04-roadmap', stroke: 1.7 }))</script>
+  </div>
+
+  <div class="mb-abs" style="left:136px;right:136px;top:136px">
+    <div class="mb-masthead" style="grid-template-columns:1fr auto">
+      <span class="mb-lab">Maverick OS &middot; roadmap</span>
+      <span class="mb-lab mb-num">03 steps</span>
+    </div>
+    <h2 class="mb-d2 mb-poster" style="margin-top:30px;max-width:10ch">Three steps.<br>
+      <span class="mb-mute">A person in all of them.</span></h2>
+  </div>
+
+  <div class="mb-abs" style="left:136px;right:136px;top:690px;--mb-index-w:118px">
+    <div class="mb-index">
+      <div><span class="mb-h1 mb-num">01</span><span class="mb-lead">Monitoring</span></div>
+      <div><span class="mb-h1 mb-num">02</span><span class="mb-lead">Operator decision support</span></div>
+      <div><span class="mb-h1 mb-num">03</span><span class="mb-lead">Supervised automation</span></div>
+    </div>
+  </div>
+
+  <div class="mb-abs" style="left:136px;right:136px;bottom:136px;display:flex;
+       align-items:flex-end;justify-content:space-between;gap:24px">
+    <img src="/identity/assets/logo/primary-charcoal.svg" alt="Mustard Bio" style="width:262px">
+    <div class="mb-rule" style="--mb-rule-h:42px;--mb-rule-pitch:10px;--mb-rule-w:3px">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+  </div>
+</div>
+
+<!-- 05 ====================================================== MASTHEAD + IMAGE
+  Piece        Instagram post, charcoal
+  Audience     a manufacturing buyer with a product and no capacity
+  Idea         the one thing this company can honestly offer a buyer today is
+               the invitation, not the line. So lead with the invitation.
+  Substance    contract manufacturing and white-label production; oral solid
+               dosage; the facility is PLANNED -> "we are building the line"
+  Hero         3D `vial`, dark, lower 46%
+  Device       the vial's own lime volume. An accent rule as well would be a
+               second lime on one piece, so there is no accent rule.          -->
+<div class="mb-art mb-dark post" id="ig-05-bring-the-formulation" data-format="instagram-portrait" style="--mb-s-d2:88px">
+  <img src="/marketing/renders/vial-dark.png" alt="" class="mb-cover" style="object-position:50% 50%">
+  <div class="mb-abs" style="left:0;right:0;top:0;height:520px;background:linear-gradient(180deg,
+       var(--mb-charcoal) 0%, rgba(34,47,48,.88) 38%, rgba(34,47,48,0) 100%)"></div>
+  <div class="mb-abs" style="left:0;right:0;bottom:0;height:230px;background:linear-gradient(0deg,
+       rgba(34,47,48,.93) 0%, rgba(34,47,48,.62) 52%, rgba(34,47,48,0) 100%)"></div>
+
+  <div class="mb-abs" style="left:136px;right:136px;top:136px">
+    <div class="mb-masthead" style="grid-template-columns:1fr 1fr 1.15fr">
+      <span class="mb-lab">Contract</span>
+      <span class="mb-lab">White-label</span>
+      <span class="mb-lab">Oral solid dosage</span>
+    </div>
+    <h2 class="mb-d2 mb-poster" style="margin-top:44px">Bring the formulation.<br>
+      <span class="mb-mute">We are building the line.</span></h2>
+  </div>
+
+  <div class="mb-abs" style="left:136px;right:136px;bottom:136px">
+    <img src="/identity/assets/logo/primary-white-dose.svg" alt="Mustard Bio" style="width:280px">
+  </div>
+</div>

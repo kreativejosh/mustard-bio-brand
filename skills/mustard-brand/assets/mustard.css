@@ -301,7 +301,16 @@
 .mb-rule{display:flex;align-items:flex-end;gap:var(--mb-rule-pitch,.5em);
   height:var(--mb-rule-h,4em);color:var(--mb-charcoal)}
 .mb-rule>span{display:block;width:var(--mb-rule-w,.14em);background:currentColor;flex:none}
-.mb-rule>span:nth-child(6){width:calc(var(--mb-rule-w,.14em)*2.2);
+/* The eleven heights belong to the device, not to the author. Without these a
+   hand-written rule of bare spans collapses to zero height and renders NOTHING
+   — silently, and brandcheck cannot see an element that is not there. rule()
+   in templates/_helpers.html still emits inline heights, which simply win. */
+.mb-rule>span:nth-child(1),.mb-rule>span:nth-child(11){height:30%}
+.mb-rule>span:nth-child(2),.mb-rule>span:nth-child(10){height:100%}
+.mb-rule>span:nth-child(3),.mb-rule>span:nth-child(9){height:85%}
+.mb-rule>span:nth-child(4),.mb-rule>span:nth-child(8){height:70%}
+.mb-rule>span:nth-child(5),.mb-rule>span:nth-child(7){height:55%}
+.mb-rule>span:nth-child(6){height:40%;width:calc(var(--mb-rule-w,.14em)*2.2);
   background:var(--mb-rule-dose,var(--mb-lime))}
 .mb-dark .mb-rule,.mb-deep .mb-rule{color:rgba(255,255,255,.22)}
 
