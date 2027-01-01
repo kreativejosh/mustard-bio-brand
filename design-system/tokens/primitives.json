@@ -1,0 +1,105 @@
+{
+  "$description": "Mustard Bio primitives. Raw values with no opinion about use. Never reference these directly in product or artwork: use semantic.json. W3C DTCG format.",
+  "color": {
+    "$type": "color",
+    "charcoal": { "$value": "#222F30", "$description": "Primary ink and the signature dark ground. CMYK 29 2 0 81." },
+    "deepsea":  { "$value": "#445E5F", "$description": "Secondary dark ground. CMYK 28 1 0 63." },
+    "sage":     { "$value": "#C9CBBE", "$description": "Quiet ground; the quiet half of a display line on dark. CMYK 1 0 6 20." },
+    "lime":     { "$value": "#A7E26E", "$description": "The dose. One per artefact. CMYK 26 0 51 11." },
+    "lime-bright": { "$value": "#B6EA82", "$description": "Lime lifted for a hover or pressed state. Already shipping on the marketing site; named here so it stops being an orphan. Never a resting colour." },
+    "mint":     { "$value": "#CEF79E", "$description": "Arrow tile, highlight surface. CMYK 17 0 36 3." },
+    "offwhite": { "$value": "#F7F7F5", "$description": "Default light ground. CMYK 0 0 1 3." },
+    "stone":    { "$value": "#E7E8E1", "$description": "Feature cards, 3D floors, quiet ink on deep sea. CMYK 0 0 3 9." },
+    "gray-1":   { "$value": "#EEEEEE", "$description": "Page bands, card frames. CMYK 0 0 0 7." },
+    "gray-2":   { "$value": "#E4E3E3", "$description": "Hairlines only." },
+    "white":    { "$value": "#FFFFFF", "$description": "Plates, editorial grounds, paper." },
+    "black":    { "$value": "#000000", "$description": "One-colour reproduction only: etching, embossing, stamps." },
+    "slate-60": { "$value": "#5C6B6C", "$description": "5.56:1 on white. Secondary ink on screen." },
+    "slate-75": { "$value": "#33494A", "$description": "9.58:1 on white. Secondary ink and labels on paper." },
+    "slate-50": { "$value": "#66756F", "$description": "4.84:1 on white, 4.51 on off-white. Quietest readable ink. Fails on stone and gray-1." },
+    "slate-35": { "$value": "#8B8F86", "$description": "3.30:1 on white. FAILS WCAG AA on every brand ground. Decoration and rules only, never type." },
+    "clay":     { "$value": "#C4553F", "$description": "Marks a 'don't' in guidance material. Not an outward-facing brand colour." }
+  },
+
+  "font": {
+    "family": {
+      "$type": "fontFamily",
+      "sans": { "$value": ["IBM Plex Sans", "-apple-system", "BlinkMacSystemFont", "Segoe UI", "Helvetica", "Arial", "sans-serif"], "$description": "Everything read as language. SIL OFL." },
+      "mono": { "$value": ["IBM Plex Mono", "ui-monospace", "Menlo", "Consolas", "monospace"], "$description": "Everything read as a value: labels, data, buttons, captions. SIL OFL." },
+      "display": { "$value": ["IBM Plex Sans Condensed", "IBM Plex Sans", "-apple-system", "Helvetica", "Arial", "sans-serif"], "$description": "Display sizes in MARKETING only. The same superfamily as the logo's wordmark, so it is a sibling rather than a foreign face, and condensed gives presence at Regular weight without going bold. SIL OFL. The website and documents stay on the Sans." }
+    },
+    "weight": {
+      "$type": "fontWeight",
+      "regular": { "$value": 400, "$description": "Display, headings and body. The only display weight." },
+      "medium":  { "$value": 500, "$description": "Emphasis and small mono labels. The heaviest weight that exists." }
+    },
+    "size": {
+      "$type": "dimension",
+      "display-1": { "$value": "112px" },
+      "display-2": { "$value": "72px" },
+      "heading-1": { "$value": "48px" },
+      "heading-2": { "$value": "32px" },
+      "lead":      { "$value": "22px" },
+      "body":      { "$value": "17px" },
+      "label":     { "$value": "13px", "$description": "Minimum on screen. In print, 6.5pt." }
+    },
+    "lineHeight": {
+      "$type": "number",
+      "display-1": { "$value": 1 },
+      "display-2": { "$value": 1.04 },
+      "heading-1": { "$value": 1.08 },
+      "heading-2": { "$value": 1.15 },
+      "lead":      { "$value": 1.38 },
+      "body":      { "$value": 1.55 },
+      "label":     { "$value": 1.4 }
+    },
+    "tracking": {
+      "$type": "dimension",
+      "display": { "$value": "-0.03em", "$description": "Display 1 and 2." },
+      "heading": { "$value": "-0.025em", "$description": "Heading 1." },
+      "snug":    { "$value": "-0.02em",  "$description": "Heading 2." },
+      "body":    { "$value": "0em" },
+      "label":   { "$value": "0.05em",  "$description": "Mono, always with uppercase." }
+    }
+  },
+
+  "radius": {
+    "$type": "dimension",
+    "1": { "$value": "6px",  "$description": "Tags, small chips." },
+    "2": { "$value": "10px", "$description": "Buttons, pills." },
+    "3": { "$value": "16px", "$description": "Cards, media frames, the logo plate." },
+    "4": { "$value": "24px", "$description": "Page bands, large panels." }
+  },
+
+  "space": {
+    "$type": "dimension",
+    "1": { "$value": "10px" }, "2": { "$value": "20px" }, "3": { "$value": "30px" },
+    "4": { "$value": "50px" }, "5": { "$value": "70px" }, "6": { "$value": "90px" },
+    "7": { "$value": "140px" }
+  },
+
+  "duration": {
+    "$type": "duration",
+    "1": { "$value": "200ms", "$description": "UI state change." },
+    "2": { "$value": "400ms", "$description": "Small reveal." },
+    "3": { "$value": "800ms", "$description": "Default entrance." },
+    "4": { "$value": "1200ms", "$description": "Long entrance, hero." }
+  },
+
+  "easing": {
+    "$type": "cubicBezier",
+    "out":  { "$value": [0.16, 1, 0.3, 1], "$description": "Expo out. Entrances and the default." },
+    "loop": { "$value": [0.65, 0, 0.35, 1], "$description": "In-out. Loops only." }
+  },
+
+  "grid": {
+    "columns": { "$type": "number", "$value": 12 },
+    "gutter":  { "$type": "dimension", "$value": "20px" }
+  },
+
+  "bleed": {
+    "$type": "dimension",
+    "$value": "3mm",
+    "$description": "Print bleed on every edge. The artboard is trim + 6mm in each dimension."
+  }
+}

@@ -1,0 +1,522 @@
+{
+  "global": {
+    "color": {
+      "charcoal": {
+        "value": "#222F30",
+        "type": "color",
+        "description": "Primary ink and the signature dark ground. CMYK 29 2 0 81."
+      },
+      "deepsea": {
+        "value": "#445E5F",
+        "type": "color",
+        "description": "Secondary dark ground. CMYK 28 1 0 63."
+      },
+      "sage": {
+        "value": "#C9CBBE",
+        "type": "color",
+        "description": "Quiet ground; the quiet half of a display line on dark. CMYK 1 0 6 20."
+      },
+      "lime": {
+        "value": "#A7E26E",
+        "type": "color",
+        "description": "The dose. One per artefact. CMYK 26 0 51 11."
+      },
+      "lime-bright": {
+        "value": "#B6EA82",
+        "type": "color",
+        "description": "Lime lifted for a hover or pressed state. Already shipping on the marketing site; named here so it stops being an orphan. Never a resting colour."
+      },
+      "mint": {
+        "value": "#CEF79E",
+        "type": "color",
+        "description": "Arrow tile, highlight surface. CMYK 17 0 36 3."
+      },
+      "offwhite": {
+        "value": "#F7F7F5",
+        "type": "color",
+        "description": "Default light ground. CMYK 0 0 1 3."
+      },
+      "stone": {
+        "value": "#E7E8E1",
+        "type": "color",
+        "description": "Feature cards, 3D floors, quiet ink on deep sea. CMYK 0 0 3 9."
+      },
+      "gray-1": {
+        "value": "#EEEEEE",
+        "type": "color",
+        "description": "Page bands, card frames. CMYK 0 0 0 7."
+      },
+      "gray-2": {
+        "value": "#E4E3E3",
+        "type": "color",
+        "description": "Hairlines only."
+      },
+      "white": {
+        "value": "#FFFFFF",
+        "type": "color",
+        "description": "Plates, editorial grounds, paper."
+      },
+      "black": {
+        "value": "#000000",
+        "type": "color",
+        "description": "One-colour reproduction only: etching, embossing, stamps."
+      },
+      "slate-60": {
+        "value": "#5C6B6C",
+        "type": "color",
+        "description": "5.56:1 on white. Secondary ink on screen."
+      },
+      "slate-75": {
+        "value": "#33494A",
+        "type": "color",
+        "description": "9.58:1 on white. Secondary ink and labels on paper."
+      },
+      "slate-50": {
+        "value": "#66756F",
+        "type": "color",
+        "description": "4.84:1 on white, 4.51 on off-white. Quietest readable ink. Fails on stone and gray-1."
+      },
+      "slate-35": {
+        "value": "#8B8F86",
+        "type": "color",
+        "description": "3.30:1 on white. FAILS WCAG AA on every brand ground. Decoration and rules only, never type."
+      },
+      "clay": {
+        "value": "#C4553F",
+        "type": "color",
+        "description": "Marks a 'don't' in guidance material. Not an outward-facing brand colour."
+      }
+    },
+    "font": {
+      "family": {
+        "sans": {
+          "value": "IBM Plex Sans",
+          "type": "fontFamilies",
+          "description": "Everything read as language. SIL OFL."
+        },
+        "mono": {
+          "value": "IBM Plex Mono",
+          "type": "fontFamilies",
+          "description": "Everything read as a value: labels, data, buttons, captions. SIL OFL."
+        },
+        "display": {
+          "value": "IBM Plex Sans Condensed",
+          "type": "fontFamilies",
+          "description": "Display sizes in MARKETING only. The same superfamily as the logo's wordmark, so it is a sibling rather than a foreign face, and condensed gives presence at Regular weight without going bold. SIL OFL. The website and documents stay on the Sans."
+        }
+      },
+      "weight": {
+        "regular": {
+          "value": "Regular",
+          "type": "fontWeights",
+          "description": "Display, headings and body. The only display weight."
+        },
+        "medium": {
+          "value": "Medium",
+          "type": "fontWeights",
+          "description": "Emphasis and small mono labels. The heaviest weight that exists."
+        }
+      },
+      "size": {
+        "display-1": {
+          "value": "112",
+          "type": "fontSizes"
+        },
+        "display-2": {
+          "value": "72",
+          "type": "fontSizes"
+        },
+        "heading-1": {
+          "value": "48",
+          "type": "fontSizes"
+        },
+        "heading-2": {
+          "value": "32",
+          "type": "fontSizes"
+        },
+        "lead": {
+          "value": "22",
+          "type": "fontSizes"
+        },
+        "body": {
+          "value": "17",
+          "type": "fontSizes"
+        },
+        "label": {
+          "value": "13",
+          "type": "fontSizes",
+          "description": "Minimum on screen. In print, 6.5pt."
+        }
+      },
+      "lineHeight": {
+        "display-1": {
+          "value": "100%",
+          "type": "lineHeights"
+        },
+        "display-2": {
+          "value": "104%",
+          "type": "lineHeights"
+        },
+        "heading-1": {
+          "value": "108%",
+          "type": "lineHeights"
+        },
+        "heading-2": {
+          "value": "115%",
+          "type": "lineHeights"
+        },
+        "lead": {
+          "value": "138%",
+          "type": "lineHeights"
+        },
+        "body": {
+          "value": "155%",
+          "type": "lineHeights"
+        },
+        "label": {
+          "value": "140%",
+          "type": "lineHeights"
+        }
+      },
+      "tracking": {
+        "display": {
+          "value": "-3%",
+          "type": "letterSpacing",
+          "description": "Display 1 and 2."
+        },
+        "heading": {
+          "value": "-2.5%",
+          "type": "letterSpacing",
+          "description": "Heading 1."
+        },
+        "snug": {
+          "value": "-2%",
+          "type": "letterSpacing",
+          "description": "Heading 2."
+        },
+        "body": {
+          "value": "0%",
+          "type": "letterSpacing"
+        },
+        "label": {
+          "value": "5%",
+          "type": "letterSpacing",
+          "description": "Mono, always with uppercase."
+        }
+      }
+    },
+    "radius": {
+      "1": {
+        "value": "6px",
+        "type": "borderRadius",
+        "description": "Tags, small chips."
+      },
+      "2": {
+        "value": "10px",
+        "type": "borderRadius",
+        "description": "Buttons, pills."
+      },
+      "3": {
+        "value": "16px",
+        "type": "borderRadius",
+        "description": "Cards, media frames, the logo plate."
+      },
+      "4": {
+        "value": "24px",
+        "type": "borderRadius",
+        "description": "Page bands, large panels."
+      }
+    },
+    "space": {
+      "1": {
+        "value": "10px",
+        "type": "spacing"
+      },
+      "2": {
+        "value": "20px",
+        "type": "spacing"
+      },
+      "3": {
+        "value": "30px",
+        "type": "spacing"
+      },
+      "4": {
+        "value": "50px",
+        "type": "spacing"
+      },
+      "5": {
+        "value": "70px",
+        "type": "spacing"
+      },
+      "6": {
+        "value": "90px",
+        "type": "spacing"
+      },
+      "7": {
+        "value": "140px",
+        "type": "spacing"
+      }
+    },
+    "grid": {
+      "gutter": {
+        "value": "20px",
+        "type": "spacing"
+      }
+    },
+    "ground": {
+      "default": {
+        "value": "#F7F7F5",
+        "type": "color",
+        "description": "The default light ground."
+      },
+      "paper": {
+        "value": "#FFFFFF",
+        "type": "color",
+        "description": "Editorial and stationery ground."
+      },
+      "quiet": {
+        "value": "#E7E8E1",
+        "type": "color",
+        "description": "Feature cards, quiet panels."
+      },
+      "band": {
+        "value": "#EEEEEE",
+        "type": "color",
+        "description": "Page bands and card frames."
+      },
+      "inverse": {
+        "value": "#222F30",
+        "type": "color",
+        "description": "The signature dark ground. Everything is legible on it."
+      },
+      "deep": {
+        "value": "#445E5F",
+        "type": "color",
+        "description": "Secondary dark ground. Narrower ink range than charcoal."
+      },
+      "sage": {
+        "value": "#C9CBBE",
+        "type": "color",
+        "description": "Quiet alternate ground. Charcoal ink only."
+      }
+    },
+    "ink": {
+      "on-light": {
+        "primary": {
+          "value": "#222F30",
+          "type": "color",
+          "description": "12.90 on off-white, 13.84 on white. Use for everything primary."
+        },
+        "secondary": {
+          "value": "#5C6B6C",
+          "type": "color",
+          "description": "5.56 on white, 5.19 on off-white, 4.51 on stone. Secondary copy on screen."
+        },
+        "print": {
+          "value": "#33494A",
+          "type": "color",
+          "description": "9.58 on white. Labels and secondary copy on paper. Use this, not slate-35."
+        },
+        "quiet": {
+          "value": "#66756F",
+          "type": "color",
+          "description": "4.84 on white, 4.51 on off-white, and nothing else. FAILS AA on stone (3.92), band (4.17) and sage (2.94). On those grounds use ink.on-light.print."
+        },
+        "display-quiet": {
+          "value": "#C9CBBE",
+          "type": "color",
+          "description": "The quiet half of a two-tone headline. 1.53 on off-white: DISPLAY SCALE ONLY, never below 2.5x the artboard base."
+        },
+        "decoration": {
+          "value": "#8B8F86",
+          "type": "color",
+          "description": "3.30 on white. FAILS AA everywhere. Rules, ticks and ornament only. NEVER type."
+        }
+      },
+      "on-dark": {
+        "primary": {
+          "value": "#FFFFFF",
+          "type": "color",
+          "description": "13.84 on charcoal."
+        },
+        "quiet": {
+          "value": "#C9CBBE",
+          "type": "color",
+          "description": "8.42 on charcoal."
+        },
+        "accent": {
+          "value": "#CEF79E",
+          "type": "color",
+          "description": "11.48 on charcoal. The quiet half of a two-tone headline on dark."
+        },
+        "dose": {
+          "value": "#A7E26E",
+          "type": "color",
+          "description": "9.06 on charcoal. The logo's dose graduation."
+        }
+      },
+      "on-deep": {
+        "primary": {
+          "value": "#FFFFFF",
+          "type": "color",
+          "description": "6.97 on deep sea."
+        },
+        "quiet": {
+          "value": "#E7E8E1",
+          "type": "color",
+          "description": "5.65 on deep sea. Use this where charcoal would take sage."
+        },
+        "accent": {
+          "value": "#CEF79E",
+          "type": "color",
+          "description": "5.78 on deep sea."
+        }
+      }
+    },
+    "accent": {
+      "dose": {
+        "value": "#A7E26E",
+        "type": "color",
+        "description": "THE DOSE. At most one lime element per artboard. Never as type on a light ground (1.53 on white). A deck or post series carries it on the cover and close only."
+      },
+      "dose-hover": {
+        "value": "#B6EA82",
+        "type": "color",
+        "description": "Interaction state for a lime surface only. 9.94 with charcoal on it. Never used at rest, and it does not count as a second dose."
+      },
+      "highlight": {
+        "value": "#CEF79E",
+        "type": "color",
+        "description": "The arrow tile and highlight surfaces. Never type on a light ground (1.21 on white)."
+      },
+      "muted": {
+        "value": "#C9CBBE",
+        "type": "color",
+        "description": "Quiet grounds and display second halves."
+      }
+    },
+    "line": {
+      "hairline": {
+        "value": "#E4E3E3",
+        "type": "color",
+        "description": "The brand separates blocks with a hairline, not a box."
+      },
+      "hairline-inverse": {
+        "value": "rgba(255,255,255,0.14)",
+        "type": "color",
+        "description": "The same hairline on a dark ground."
+      }
+    },
+    "surface": {
+      "plate": {
+        "value": "#FFFFFF",
+        "type": "color",
+        "description": "The white plate the logo sits on over imagery or a busy light ground."
+      },
+      "tag-light": {
+        "value": "#FFFFFF",
+        "type": "color"
+      },
+      "tag-inverse": {
+        "value": "rgba(255,255,255,0.12)",
+        "type": "color"
+      },
+      "rule-inverse": {
+        "value": "rgba(255,255,255,0.22)",
+        "type": "color",
+        "description": "Calibration-rule ticks on dark, so only the lime dose reads."
+      },
+      "chip-inverse": {
+        "value": "rgba(167,226,110,0.16)",
+        "type": "color"
+      }
+    },
+    "feedback": {
+      "danger": {
+        "value": "#C4553F",
+        "type": "color",
+        "description": "Marks a 'don't' in guidance material only. Never in outward-facing work."
+      }
+    },
+    "text": {
+      "display-1": {
+        "type": "typography",
+        "value": {
+          "fontFamily": "IBM Plex Sans",
+          "fontWeight": "Regular",
+          "fontSize": "112",
+          "lineHeight": "100%",
+          "letterSpacing": "-3%"
+        }
+      },
+      "display-2": {
+        "type": "typography",
+        "value": {
+          "fontFamily": "IBM Plex Sans",
+          "fontWeight": "Regular",
+          "fontSize": "72",
+          "lineHeight": "104%",
+          "letterSpacing": "-3%"
+        }
+      },
+      "heading-1": {
+        "type": "typography",
+        "value": {
+          "fontFamily": "IBM Plex Sans",
+          "fontWeight": "Regular",
+          "fontSize": "48",
+          "lineHeight": "108%",
+          "letterSpacing": "-2.5%"
+        }
+      },
+      "heading-2": {
+        "type": "typography",
+        "value": {
+          "fontFamily": "IBM Plex Sans",
+          "fontWeight": "Regular",
+          "fontSize": "32",
+          "lineHeight": "115%",
+          "letterSpacing": "-2%"
+        }
+      },
+      "lead": {
+        "type": "typography",
+        "value": {
+          "fontFamily": "IBM Plex Sans",
+          "fontWeight": "Regular",
+          "fontSize": "22",
+          "lineHeight": "138%",
+          "letterSpacing": "-1%"
+        }
+      },
+      "body": {
+        "type": "typography",
+        "value": {
+          "fontFamily": "IBM Plex Sans",
+          "fontWeight": "Regular",
+          "fontSize": "17",
+          "lineHeight": "155%",
+          "letterSpacing": "0%"
+        }
+      },
+      "label": {
+        "type": "typography",
+        "description": "Always uppercase. Never body copy.",
+        "value": {
+          "fontFamily": "IBM Plex Mono",
+          "fontWeight": "Regular",
+          "fontSize": "13",
+          "lineHeight": "140%",
+          "letterSpacing": "5%",
+          "textCase": "uppercase"
+        }
+      }
+    }
+  },
+  "$themes": [],
+  "$metadata": {
+    "tokenSetOrder": [
+      "global"
+    ]
+  }
+}

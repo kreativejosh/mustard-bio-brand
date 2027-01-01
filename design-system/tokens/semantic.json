@@ -1,0 +1,86 @@
+{
+  "$description": "Mustard Bio semantic tokens: the roles. This is the layer product and artwork should use. Each ink token names the grounds it is legal on, with its measured WCAG 2.1 ratio. Choosing an ink from the wrong group is the commonest way to break the brand.",
+
+  "ground": {
+    "$type": "color",
+    "default": { "$value": "{color.offwhite}", "$description": "The default light ground." },
+    "paper":   { "$value": "{color.white}",    "$description": "Editorial and stationery ground." },
+    "quiet":   { "$value": "{color.stone}",    "$description": "Feature cards, quiet panels." },
+    "band":    { "$value": "{color.gray-1}",   "$description": "Page bands and card frames." },
+    "inverse": { "$value": "{color.charcoal}", "$description": "The signature dark ground. Everything is legible on it." },
+    "deep":    { "$value": "{color.deepsea}",  "$description": "Secondary dark ground. Narrower ink range than charcoal." },
+    "sage":    { "$value": "{color.sage}",     "$description": "Quiet alternate ground. Charcoal ink only." }
+  },
+
+  "ink": {
+    "$type": "color",
+    "on-light": {
+      "$description": "For default, paper, quiet, band and sage grounds.",
+      "primary":   { "$value": "{color.charcoal}", "$description": "12.90 on off-white, 13.84 on white. Use for everything primary." },
+      "secondary": { "$value": "{color.slate-60}", "$description": "5.56 on white, 5.19 on off-white, 4.51 on stone. Secondary copy on screen." },
+      "print":     { "$value": "{color.slate-75}", "$description": "9.58 on white. Labels and secondary copy on paper. Use this, not slate-35." },
+      "quiet":     { "$value": "{color.slate-50}", "$description": "4.84 on white, 4.51 on off-white, and nothing else. FAILS AA on stone (3.92), band (4.17) and sage (2.94). On those grounds use ink.on-light.print." },
+      "display-quiet": { "$value": "{color.sage}", "$description": "The quiet half of a two-tone headline. 1.53 on off-white: DISPLAY SCALE ONLY, never below 2.5x the artboard base." },
+      "decoration": { "$value": "{color.slate-35}", "$description": "3.30 on white. FAILS AA everywhere. Rules, ticks and ornament only. NEVER type." }
+    },
+    "on-dark": {
+      "$description": "For the inverse (charcoal) ground. Everything in the palette clears AA here.",
+      "primary": { "$value": "{color.white}", "$description": "13.84 on charcoal." },
+      "quiet":   { "$value": "{color.sage}",  "$description": "8.42 on charcoal." },
+      "accent":  { "$value": "{color.mint}",  "$description": "11.48 on charcoal. The quiet half of a two-tone headline on dark." },
+      "dose":    { "$value": "{color.lime}",  "$description": "9.06 on charcoal. The logo's dose graduation." }
+    },
+    "on-deep": {
+      "$description": "For the deep sea ground. NARROWER than charcoal: sage is only 4.24 here and fails AA.",
+      "primary": { "$value": "{color.white}", "$description": "6.97 on deep sea." },
+      "quiet":   { "$value": "{color.stone}", "$description": "5.65 on deep sea. Use this where charcoal would take sage." },
+      "accent":  { "$value": "{color.mint}",  "$description": "5.78 on deep sea." }
+    }
+  },
+
+  "accent": {
+    "$type": "color",
+    "dose":      { "$value": "{color.lime}", "$description": "THE DOSE. At most one lime element per artboard. Never as type on a light ground (1.53 on white). A deck or post series carries it on the cover and close only." },
+    "dose-hover": { "$value": "{color.lime-bright}", "$description": "Interaction state for a lime surface only. 9.94 with charcoal on it. Never used at rest, and it does not count as a second dose." },
+    "highlight": { "$value": "{color.mint}", "$description": "The arrow tile and highlight surfaces. Never type on a light ground (1.21 on white)." },
+    "muted":     { "$value": "{color.sage}", "$description": "Quiet grounds and display second halves." }
+  },
+
+  "line": {
+    "$type": "color",
+    "hairline":         { "$value": "{color.gray-2}", "$description": "The brand separates blocks with a hairline, not a box." },
+    "hairline-inverse": { "$value": "rgba(255,255,255,0.14)", "$description": "The same hairline on a dark ground." }
+  },
+
+  "surface": {
+    "$type": "color",
+    "plate":        { "$value": "{color.white}", "$description": "The white plate the logo sits on over imagery or a busy light ground." },
+    "tag-light":    { "$value": "{color.white}" },
+    "tag-inverse":  { "$value": "rgba(255,255,255,0.12)" },
+    "rule-inverse": { "$value": "rgba(255,255,255,0.22)", "$description": "Calibration-rule ticks on dark, so only the lime dose reads." },
+    "chip-inverse": { "$value": "rgba(167,226,110,0.16)" }
+  },
+
+  "feedback": {
+    "$type": "color",
+    "danger": { "$value": "{color.clay}", "$description": "Marks a 'don't' in guidance material only. Never in outward-facing work." }
+  },
+
+  "text": {
+    "$description": "Composite typography tokens. These import into Figma as text styles.",
+    "display-1": { "$type": "typography", "$value": { "fontFamily": "{font.family.sans}", "fontWeight": "{font.weight.regular}", "fontSize": "{font.size.display-1}", "lineHeight": "{font.lineHeight.display-1}", "letterSpacing": "{font.tracking.display}" } },
+    "display-2": { "$type": "typography", "$value": { "fontFamily": "{font.family.sans}", "fontWeight": "{font.weight.regular}", "fontSize": "{font.size.display-2}", "lineHeight": "{font.lineHeight.display-2}", "letterSpacing": "{font.tracking.display}" } },
+    "heading-1": { "$type": "typography", "$value": { "fontFamily": "{font.family.sans}", "fontWeight": "{font.weight.regular}", "fontSize": "{font.size.heading-1}", "lineHeight": "{font.lineHeight.heading-1}", "letterSpacing": "{font.tracking.heading}" } },
+    "heading-2": { "$type": "typography", "$value": { "fontFamily": "{font.family.sans}", "fontWeight": "{font.weight.regular}", "fontSize": "{font.size.heading-2}", "lineHeight": "{font.lineHeight.heading-2}", "letterSpacing": "{font.tracking.snug}" } },
+    "lead":      { "$type": "typography", "$value": { "fontFamily": "{font.family.sans}", "fontWeight": "{font.weight.regular}", "fontSize": "{font.size.lead}", "lineHeight": "{font.lineHeight.lead}", "letterSpacing": "-0.01em" } },
+    "body":      { "$type": "typography", "$value": { "fontFamily": "{font.family.sans}", "fontWeight": "{font.weight.regular}", "fontSize": "{font.size.body}", "lineHeight": "{font.lineHeight.body}", "letterSpacing": "{font.tracking.body}" } },
+    "label":     { "$type": "typography", "$value": { "fontFamily": "{font.family.mono}", "fontWeight": "{font.weight.regular}", "fontSize": "{font.size.label}", "lineHeight": "{font.lineHeight.label}", "letterSpacing": "{font.tracking.label}", "textCase": "uppercase" }, "$description": "Always uppercase. Never body copy." }
+  },
+
+  "motion": {
+    "entrance": { "$type": "duration", "$value": "{duration.3}" },
+    "ui":       { "$type": "duration", "$value": "{duration.1}" },
+    "ease":     { "$type": "cubicBezier", "$value": "{easing.out}" },
+    "ease-loop":{ "$type": "cubicBezier", "$value": "{easing.loop}" }
+  }
+}

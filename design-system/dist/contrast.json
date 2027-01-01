@@ -1,0 +1,380 @@
+{
+  "default": {
+    "on-light.primary": {
+      "ratio": 12.9,
+      "level": "AAA"
+    },
+    "on-light.secondary": {
+      "ratio": 5.19,
+      "level": "AA"
+    },
+    "on-light.print": {
+      "ratio": 8.93,
+      "level": "AAA"
+    },
+    "on-light.quiet": {
+      "ratio": 4.51,
+      "level": "AA"
+    },
+    "on-light.display-quiet": {
+      "ratio": 1.53,
+      "level": "fail"
+    },
+    "on-light.decoration": {
+      "ratio": 3.07,
+      "level": "AA-large"
+    },
+    "on-dark.primary": {
+      "ratio": 1.07,
+      "level": "fail"
+    },
+    "on-dark.quiet": {
+      "ratio": 1.53,
+      "level": "fail"
+    },
+    "on-dark.accent": {
+      "ratio": 1.12,
+      "level": "fail"
+    },
+    "on-dark.dose": {
+      "ratio": 1.42,
+      "level": "fail"
+    },
+    "on-deep.primary": {
+      "ratio": 1.07,
+      "level": "fail"
+    },
+    "on-deep.quiet": {
+      "ratio": 1.15,
+      "level": "fail"
+    },
+    "on-deep.accent": {
+      "ratio": 1.12,
+      "level": "fail"
+    }
+  },
+  "paper": {
+    "on-light.primary": {
+      "ratio": 13.84,
+      "level": "AAA"
+    },
+    "on-light.secondary": {
+      "ratio": 5.56,
+      "level": "AA"
+    },
+    "on-light.print": {
+      "ratio": 9.58,
+      "level": "AAA"
+    },
+    "on-light.quiet": {
+      "ratio": 4.84,
+      "level": "AA"
+    },
+    "on-light.display-quiet": {
+      "ratio": 1.64,
+      "level": "fail"
+    },
+    "on-light.decoration": {
+      "ratio": 3.3,
+      "level": "AA-large"
+    },
+    "on-dark.primary": {
+      "ratio": 1,
+      "level": "fail"
+    },
+    "on-dark.quiet": {
+      "ratio": 1.64,
+      "level": "fail"
+    },
+    "on-dark.accent": {
+      "ratio": 1.21,
+      "level": "fail"
+    },
+    "on-dark.dose": {
+      "ratio": 1.53,
+      "level": "fail"
+    },
+    "on-deep.primary": {
+      "ratio": 1,
+      "level": "fail"
+    },
+    "on-deep.quiet": {
+      "ratio": 1.23,
+      "level": "fail"
+    },
+    "on-deep.accent": {
+      "ratio": 1.21,
+      "level": "fail"
+    }
+  },
+  "quiet": {
+    "on-light.primary": {
+      "ratio": 11.22,
+      "level": "AAA"
+    },
+    "on-light.secondary": {
+      "ratio": 4.51,
+      "level": "AA"
+    },
+    "on-light.print": {
+      "ratio": 7.77,
+      "level": "AAA"
+    },
+    "on-light.quiet": {
+      "ratio": 3.92,
+      "level": "AA-large"
+    },
+    "on-light.display-quiet": {
+      "ratio": 1.33,
+      "level": "fail"
+    },
+    "on-light.decoration": {
+      "ratio": 2.67,
+      "level": "fail"
+    },
+    "on-dark.primary": {
+      "ratio": 1.23,
+      "level": "fail"
+    },
+    "on-dark.quiet": {
+      "ratio": 1.33,
+      "level": "fail"
+    },
+    "on-dark.accent": {
+      "ratio": 1.02,
+      "level": "fail"
+    },
+    "on-dark.dose": {
+      "ratio": 1.24,
+      "level": "fail"
+    },
+    "on-deep.primary": {
+      "ratio": 1.23,
+      "level": "fail"
+    },
+    "on-deep.quiet": {
+      "ratio": 1,
+      "level": "fail"
+    },
+    "on-deep.accent": {
+      "ratio": 1.02,
+      "level": "fail"
+    }
+  },
+  "band": {
+    "on-light.primary": {
+      "ratio": 11.93,
+      "level": "AAA"
+    },
+    "on-light.secondary": {
+      "ratio": 4.8,
+      "level": "AA"
+    },
+    "on-light.print": {
+      "ratio": 8.25,
+      "level": "AAA"
+    },
+    "on-light.quiet": {
+      "ratio": 4.17,
+      "level": "AA-large"
+    },
+    "on-light.display-quiet": {
+      "ratio": 1.42,
+      "level": "fail"
+    },
+    "on-light.decoration": {
+      "ratio": 2.84,
+      "level": "fail"
+    },
+    "on-dark.primary": {
+      "ratio": 1.16,
+      "level": "fail"
+    },
+    "on-dark.quiet": {
+      "ratio": 1.42,
+      "level": "fail"
+    },
+    "on-dark.accent": {
+      "ratio": 1.04,
+      "level": "fail"
+    },
+    "on-dark.dose": {
+      "ratio": 1.32,
+      "level": "fail"
+    },
+    "on-deep.primary": {
+      "ratio": 1.16,
+      "level": "fail"
+    },
+    "on-deep.quiet": {
+      "ratio": 1.06,
+      "level": "fail"
+    },
+    "on-deep.accent": {
+      "ratio": 1.04,
+      "level": "fail"
+    }
+  },
+  "inverse": {
+    "on-light.primary": {
+      "ratio": 1,
+      "level": "fail"
+    },
+    "on-light.secondary": {
+      "ratio": 2.49,
+      "level": "fail"
+    },
+    "on-light.print": {
+      "ratio": 1.45,
+      "level": "fail"
+    },
+    "on-light.quiet": {
+      "ratio": 2.86,
+      "level": "fail"
+    },
+    "on-light.display-quiet": {
+      "ratio": 8.42,
+      "level": "AAA"
+    },
+    "on-light.decoration": {
+      "ratio": 4.2,
+      "level": "AA-large"
+    },
+    "on-dark.primary": {
+      "ratio": 13.84,
+      "level": "AAA"
+    },
+    "on-dark.quiet": {
+      "ratio": 8.42,
+      "level": "AAA"
+    },
+    "on-dark.accent": {
+      "ratio": 11.48,
+      "level": "AAA"
+    },
+    "on-dark.dose": {
+      "ratio": 9.06,
+      "level": "AAA"
+    },
+    "on-deep.primary": {
+      "ratio": 13.84,
+      "level": "AAA"
+    },
+    "on-deep.quiet": {
+      "ratio": 11.22,
+      "level": "AAA"
+    },
+    "on-deep.accent": {
+      "ratio": 11.48,
+      "level": "AAA"
+    }
+  },
+  "deep": {
+    "on-light.primary": {
+      "ratio": 1.99,
+      "level": "fail"
+    },
+    "on-light.secondary": {
+      "ratio": 1.25,
+      "level": "fail"
+    },
+    "on-light.print": {
+      "ratio": 1.37,
+      "level": "fail"
+    },
+    "on-light.quiet": {
+      "ratio": 1.44,
+      "level": "fail"
+    },
+    "on-light.display-quiet": {
+      "ratio": 4.24,
+      "level": "AA-large"
+    },
+    "on-light.decoration": {
+      "ratio": 2.12,
+      "level": "fail"
+    },
+    "on-dark.primary": {
+      "ratio": 6.97,
+      "level": "AA"
+    },
+    "on-dark.quiet": {
+      "ratio": 4.24,
+      "level": "AA-large"
+    },
+    "on-dark.accent": {
+      "ratio": 5.78,
+      "level": "AA"
+    },
+    "on-dark.dose": {
+      "ratio": 4.56,
+      "level": "AA"
+    },
+    "on-deep.primary": {
+      "ratio": 6.97,
+      "level": "AA"
+    },
+    "on-deep.quiet": {
+      "ratio": 5.65,
+      "level": "AA"
+    },
+    "on-deep.accent": {
+      "ratio": 5.78,
+      "level": "AA"
+    }
+  },
+  "sage": {
+    "on-light.primary": {
+      "ratio": 8.42,
+      "level": "AAA"
+    },
+    "on-light.secondary": {
+      "ratio": 3.38,
+      "level": "AA-large"
+    },
+    "on-light.print": {
+      "ratio": 5.82,
+      "level": "AA"
+    },
+    "on-light.quiet": {
+      "ratio": 2.94,
+      "level": "fail"
+    },
+    "on-light.display-quiet": {
+      "ratio": 1,
+      "level": "fail"
+    },
+    "on-light.decoration": {
+      "ratio": 2,
+      "level": "fail"
+    },
+    "on-dark.primary": {
+      "ratio": 1.64,
+      "level": "fail"
+    },
+    "on-dark.quiet": {
+      "ratio": 1,
+      "level": "fail"
+    },
+    "on-dark.accent": {
+      "ratio": 1.36,
+      "level": "fail"
+    },
+    "on-dark.dose": {
+      "ratio": 1.08,
+      "level": "fail"
+    },
+    "on-deep.primary": {
+      "ratio": 1.64,
+      "level": "fail"
+    },
+    "on-deep.quiet": {
+      "ratio": 1.33,
+      "level": "fail"
+    },
+    "on-deep.accent": {
+      "ratio": 1.36,
+      "level": "fail"
+    }
+  }
+}
