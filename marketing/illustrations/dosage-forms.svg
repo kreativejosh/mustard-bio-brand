@@ -1,0 +1,35 @@
+<!-- Dosage forms, drawn for the January 2027 feed. A technical elevation-and-plan
+     diagram, in the brand's ruled geometry. The THIRD form is dashed on purpose:
+     semi-solids are a possible expansion, not a plan, and the drawing carries
+     that hedge so the caption does not have to. currentColor throughout. -->
+<svg class="mb-illo" viewBox="0 0 900 300" fill="none" stroke="currentColor"
+     stroke-width="2" stroke-linecap="square" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!-- baseline the three forms are measured from -->
+  <path d="M0 262H900" stroke-opacity=".42"/>
+
+  <!-- 1 · TABLET — elevation over plan -->
+  <path d="M88 96h124a22 22 0 0 1 0 44H88a22 22 0 0 1 0-44z"/>
+  <path d="M150 96v44" stroke-opacity=".55"/>
+  <circle cx="150" cy="204" r="36"/>
+  <path d="M150 168v72" stroke-opacity=".55"/>
+  <path d="M150 240v22M88 252v20M212 252v20" stroke-opacity=".42"/>
+  <path d="M88 262h124" stroke-opacity=".75"/>
+
+  <!-- 2 · CAPSULE — elevation over plan, seam marked -->
+  <path d="M388 96h124a22 22 0 0 1 0 44H388a22 22 0 0 1 0-44z"/>
+  <path d="M468 97v42" stroke-opacity=".55"/>
+  <path d="M388 118h124" stroke-opacity=".22"/>
+  <ellipse cx="450" cy="204" rx="36" ry="22"/>
+  <path d="M450 182v44" stroke-opacity=".55"/>
+  <path d="M450 226v36M388 252v20M512 252v20" stroke-opacity=".42"/>
+  <path d="M388 262h124" stroke-opacity=".75"/>
+
+  <!-- 3 · SEMI-SOLID — dashed, because it is possible and not planned -->
+  <g stroke-dasharray="7 7">
+    <path d="M706 90h88v12h-88z"/>
+    <path d="M696 102h108v38a14 14 0 0 1-14 14h-80a14 14 0 0 1-14-14z"/>
+    <circle cx="750" cy="204" r="36"/>
+    <path d="M750 240v22M696 252v20M804 252v20" stroke-opacity=".5"/>
+    <path d="M696 262h108" stroke-opacity=".75"/>
+  </g>
+</svg>

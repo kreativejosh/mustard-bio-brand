@@ -109,4 +109,42 @@ export const SCENES = {
     contact(scene, 0, 0, 6.0, 2.0, 0.002, 0.20);
     return { scene, camera: cam, update(t) { g.rotation.y = Math.sin(t * 0.22) * 0.06; } };
   },
+
+  // SCATTER — a field of dosage forms at varied depth, the nearest sharp and
+  // the far ones sinking into the ground through fog. Taken from the way the
+  // category photographs product: the object is texture, not a hero. One
+  // frosted lime form among them is the dose.
+  scatter({ renderer, aspect, variant }) {
+    const dark = variant !== 'light';
+    const { scene, cam } = rig(renderer, variant, aspect, [0, 0.2, 5.1], [0, 0, 0], 38);
+    scene.fog = new THREE.FogExp2(dark ? '#2b3c3d' : '#e4e6df', 0.085);
+    const g = new THREE.Group(); scene.add(g);
+
+    // deterministic placement: a field must be reproducible, not a dice roll
+    let a = 20260101;
+    const r = () => ((a = (a * 1664525 + 1013904223) >>> 0) / 4294967296);
+
+    const K = 2.6;                                  // the field is the subject, not a speck
+    const tabletGeo = new THREE.LatheGeometry([[0, 0.055], [0.10, 0.052], [0.155, 0.032],
+      [0.168, 0], [0.155, -0.032], [0.10, -0.052], [0, -0.055]]
+      .map(([x, y]) => new THREE.Vector2(x * K, y * K)), 48);
+    const capGeo = new THREE.CapsuleGeometry(0.085 * K, 0.175 * K, 8, 32);
+
+    const limeAt = 4;
+    for (let i = 0; i < 26; i++) {
+      const isCap = i % 3 === 1;
+      const m = i === limeAt
+        ? frosted(C.lime, { roughness: 0.30, transmission: 0.0, attd: 0.6 })
+        : solid(i % 5 === 3 ? C.stone : '#FAFAF8', { roughness: 0.52, clearcoat: 0.25 });
+      const o = new THREE.Mesh(isCap ? capGeo : tabletGeo, m);
+      const z = -4.6 + r() * 5.6;
+      const spread = 1.15 + (z + 4.6) * 0.30;
+      o.position.set((r() * 2 - 1) * spread, (r() * 2 - 1) * spread * 0.78, z);
+      o.rotation.set(r() * 6.3, r() * 6.3, r() * 6.3);
+      if (i === limeAt) o.position.set(0.48, 0.22, 1.35);   // the dose sits forward
+      g.add(o);
+    }
+    return { scene, camera: cam, update(t) { g.rotation.y = Math.sin(t * 0.16) * 0.05; } };
+  },
+
 };

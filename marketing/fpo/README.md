@@ -13,6 +13,9 @@ frame from a real shoot, or licensed photography graded to match.
 |---|---|
 | `fpo-operator-panel.png` | An operator at the capsule filler's control panel, seen from behind. Manufacturing stories. |
 | `fpo-hands-vial.png` | Gloved hands with a vial at the QC bench. Quality and process stories. |
+| `fpo-gloved-punch.png` | A powdered latex glove lifting a punch out of a tablet press turret. Extreme macro; process and tooling stories. |
+| `fpo-corridor-operator.png` | A cleanroom corridor with one operator small and turned away at the far end. Facility stories. |
+| `fpo-vials-rack.png` | Sample vials in a rack on a steel bench, modern QC lab. Quality and release stories. |
 
 ## They must read as photographs, and here is what actually works
 
@@ -43,3 +46,24 @@ guarantee, only a better bet. The technology stories use the identity's own 3D
 renders instead, which are honest about being renders.
 
 None of this applies to a real shoot, where a face is exactly what you want.
+
+
+## Two more things learned on the second batch (January 2027)
+
+**A smooth saturated surface will be illustrated; a textured one will not.**
+A blue nitrile glove came back flat-shaded with hard-edged highlights and no
+fabric at all, while the steel tooling in the same frame was photographic. The
+model stylises anything it can get away with simplifying. The fix was to give
+it a surface it has to render honestly: a *white latex* glove, creased over the
+knuckles and **dusted with fine powder that settles in the folds**. Same
+subject, same model, same prompt length — fully photographic. Put the texture
+in the prompt as the subject of a clause, not as an adjective.
+
+**Say where the picture is, or you will get somewhere else.** A prompt for
+laboratory glassware returned a beautiful shot on what was plainly an old
+domestic table by a window — apothecary, not a technology-led factory. Naming
+what must NOT be in frame ("no wood, no domestic window, no daylight from
+outside") fixed it in one pass.
+
+Both batches confirm the original rule: **check at full size.** Neither failure
+was visible in a thumbnail.

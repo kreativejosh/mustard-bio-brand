@@ -15,6 +15,16 @@ re-render. Do not hand over only a flattened image.
 | `event-posters.html` | `poster-01-built-to-specification` | the type, crossing a quiet circle |
 | A3, 300 dpi + PDF | `poster-02-bring-us-a-product` | the photograph, in a colour block the line crosses into |
 | | `poster-03-break-it` | the word |
+| `feed-run-02.html` | `r2-01-decisions` | the product field |
+| 1080 × 1350, a run of ten | `r2-02-a-tolerance` | the hand at the press |
+| | `r2-03-two` | the figure |
+| | `r2-04-six-things` | the list |
+| | `r2-05-somewhere-to-put-it` | the corridor |
+| | `r2-06-two-forms` | the drawing |
+| | `r2-07-rest` | the object, no type |
+| | `r2-08-the-record` | the QC bench |
+| | `r2-09-your-name` | the type, crossed by the trace |
+| | `r2-10-conversations` | the quiet field |
 | `feed-instagram.html` | `ig-01-two-businesses` | the strata render |
 | 1080 × 1350, a run of five | `ig-02-a-reading` | the type, over a sampling grid |
 | | `ig-03-mowe` | the figure, over terrain |
@@ -151,3 +161,61 @@ index pieces and both with the same cause:
 
 No Pantone is nominated for lime `#A7E26E`. It does not affect these ten — they
 are screen only — but it will stop the first print job that needs a spot.
+
+
+---
+
+## Feed run 02 — designed from the category, January 2027
+
+Ten posts, all `instagram-portrait`. Researched pharmaceutical and biotech
+social work first, then took the **structures** and left the surface.
+
+| Taken | Where it lands |
+|---|---|
+| The oversized tone-on-tone ground form | 01, 10 |
+| The giant figure with a product field | 03 |
+| Type interlocking with the object | 09 |
+| A numbered series marker on every tile | all ten |
+| Extreme macro rather than mid-shot | 02 |
+| The chip row of constituents | 04 |
+| The drawn explain-diagram | 06 |
+| The full-bleed rest tile carrying no type | 07 |
+| Presenting the set as a **grid**, not as ten posts | the whole run |
+
+Not taken: loud primary palettes, gradient meshes, glowing molecules, bold sans
+headlines, exclamation copy. Those belong to consumer supplement brands buying
+attention. This company's credibility is restraint, so the structures transfer
+and the surface does not.
+
+### All three media, generated for this run
+
+- **3D** — `scatter` in `identity/render/scenes-feed.js`: a field of dosage
+  forms at varied depth under exponential fog, one frosted lime among them.
+  Deterministic placement, because a field has to be reproducible. A second
+  scene, `tablet`, was authored and dropped: the lime cropped at the frame edge
+  and the lathe's lower bevel read as a crease.
+- **Illustration** — `illustrations/dosage-forms.svg`, drawn for 06. An
+  elevation-and-plan technical diagram where **the third form is dashed**,
+  because semi-solids are a possible expansion and not a plan. The drawing
+  carries the hedge so the caption does not have to.
+- **Photography** — three new frames in `fpo/`, still FOR POSITION ONLY.
+
+### Three more defects in the skill, found by using it
+
+- **`.mb-grade` had no `:not(.mb-abs)` guard**, so `.mb-grade.mb-abs` kept
+  `position:relative`, collapsed to zero height, and the photograph silently
+  never appeared. Same bug class already fixed on `.mb-frame`, `.mb-duotone`,
+  `.mb-notch` and `.mb-card` — this one was missed.
+- **No unmarked chip existed.** A row of six `.mb-tag`s is six doses, which is
+  the opposite of the brand's one idea. Added `.mb-tag.mb-plain`, which must
+  use `content:none` — a `display:none` pseudo-element still reports a lime
+  background to the checker.
+- The checker's **`max-width` in `ch`** silently caused an overflow error on 10
+  that read as "the canvas is too small" when 138px of canvas was spare. Worth
+  measuring before trusting the message.
+
+### Flagged and left
+
+14 warnings, all of them the over-image contrast notice the checker cannot
+measure. Every one was checked by eye; 01 and 05 had their scrims deepened as a
+result, 02 had its bottom scrim taken from 640px to 720px.
